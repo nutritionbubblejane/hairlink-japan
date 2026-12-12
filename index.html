@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>HairLink Japan｜不會日文也能在日本做頭髮</title>
+<meta name="description" content="給台灣旅客的日本美髮小工具：日文溝通卡（含護髮）、HOT PEPPER 方案對照與優惠券檢查、預約教學與註冊資料準備。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="HairLink Japan｜不會日文也能在日本做頭髮">
+<meta property="og:description" content="給台灣旅客的日本美髮小工具：日文溝通卡、HOT PEPPER 優惠券檢查、預約教學。試用版，歡迎回報卡住的地方。">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HairLink Japan｜不會日文也能在日本做頭髮">
+<meta name="twitter:description" content="給台灣旅客的日本美髮小工具：日文溝通卡、HOT PEPPER 優惠券檢查、預約教學。">
+<style>
+:root{
+--bg:#fdf7f7; --surface:#ffffff; --surface2:#fff1f2; --ink:#241a1e; --muted:#75636b;
+--line:#ecd9de; --accent:#c9184a; --accent-ink:#ffffff; --teal:#0f766e; --amber:#b45309;
+--red:#b91c1c; --green:#15803d; --chip:#ffffff; --chip-on:#241a1e; --chip-on-ink:#fff;
+--shadow:0 10px 30px rgba(120,30,60,.08);
+}
+@media (prefers-color-scheme:dark){
+:root{--bg:#171114;--surface:#221a1e;--surface2:#2b1f26;--ink:#f6ecef;--muted:#c2aab3;--line:#3d2c34;
+--accent:#fb7185;--accent-ink:#2a0e16;--teal:#2dd4bf;--amber:#fbbf24;--red:#f87171;--green:#4ade80;
+--chip:#221a1e;--chip-on:#f6ecef;--chip-on-ink:#241a1e;--shadow:0 10px 30px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);
+font-family:"Hiragino Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input,textarea,select{font:inherit;color:inherit}
+button{min-height:40px;cursor:pointer}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:2px;padding:8px 10px}
+nav a{flex:0 0 auto;white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:700;font-size:.9rem;padding:8px 7px;border-radius:999px}
+nav a:hover{background:var(--surface2)}
+nav a.brand{color:var(--accent)}
+.hero{padding:44px 0 26px}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.18;margin:.1em 0.35em;letter-spacing:.01em}
+.hero h1 .jp{color:var(--accent)}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:44em;margin:0 0 20px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);
+padding:11px 18px;border-radius:999px;font-weight:800;text-decoration:none;color:var(--ink);min-height:44px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:active{transform:translateY(1px)}
+.pain{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 6px}
+.pain div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.pain b{display:block;font-size:1.02rem;margin-bottom:4px}
+.pain span{color:var(--muted);font-size:.93rem}
+section{padding:38px 0 10px;scroll-margin-top:64px}
+.sec-head{max-width:46em}
+.sec-head.no{font-weight:900;color:var(--accent);letter-spacing:.14em;font-size:.85rem}
+.sec-head h2{font-size:clamp(1.55rem,4vw,2.2rem);margin:.15em 0.3em;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0 0 18px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);margin-bottom:16px}
+.group{margin-bottom:18px}
+.group>h3{font-size:1rem;margin:0 0 8px}
+.group>h3 small{color:var(--muted);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--chip);border-radius:999px;padding:8px 15px;font-weight:700;font-size:.95rem;min-height:42px}
+.chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
+.chip .jp{font-weight:500;opacity:.72;font-size:.86em;margin-left:3px}
+.group-note{background:var(--surface2);border-radius:12px;padding:11px 14px;font-size:.9rem;color:var(--muted);margin:0 0 12px}
+.group-note b{color:var(--ink)}
+.note-cat{margin:16px 0 8px;font-weight:800;font-size:.95rem}
+.note-cat:first-child{margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+label.f{display:block;font-weight:800;margin:0 0 6px;font-size:.95rem}
+input[type=text],input[type=email],input[type=tel],input[type=date],textarea,select{
+width:100%;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:11px 13px;min-height:46px}
+textarea{resize:vertical;line-height:1.6}
+.hint{color:var(--muted);font-size:.88rem;margin-top:6px}
+.warn{background:var(--surface2);border-radius:14px;padding:14px 16px;font-size:.95rem;margin:14px 0}
+.warn b{color:var(--accent)}
+/* 溝通卡預覽：永遠白底，方便現場出示 */
+.card-preview{background:#fff;color:#1c1418;border:2px solid #1c1418;border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.card-preview .hello{font-size:.95rem;color:#6b5560;border-bottom:1.5px dashed #d9c3cb;padding-bottom:12px;margin-bottom:14px}
+.card-preview .hello b{color:#c9184a;font-size:1.15rem;line-height:1.5}
+.card-line{margin-bottom:13px}
+.card-line .ja{font-weight:800;line-height:1.5}
+.card-line .zh{color:#8a707b;font-size:.85rem}
+.card-preview[data-size="m"] .ja{font-size:1.22rem}
+.card-preview[data-size="l"] .ja{font-size:1.75rem}
+.card-preview[data-size="l"] .zh{font-size:1rem}
+.card-preview[data-size="l"] .hello{font-size:1.05rem}
+.card-preview[data-size="l"] .hello b{font-size:1.5rem}
+.card-preview .empty{color:#8a707b}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tool-btn{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px;font-weight:800;min-height:42px}
+.tool-btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.copied{color:var(--green);font-weight:800;align-self:center}
+.save-overlay{position:fixed;inset:0;z-index:60;background:rgba(20,10,14,.72);display:grid;place-items:center;padding:18px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px),18px)}
+.save-overlay[hidden]{display:none}
+.save-sheet{background:var(--surface);color:var(--ink);border-radius:20px;max-width:460px;width:100%;max-height:92vh;overflow:auto;padding:20px;box-shadow:var(--shadow)}
+.save-sheet h3{margin:0 0 6px;font-size:1.2rem}
+.save-sheet p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.save-sheet img{display:block;width:100%;height:auto;border:1.5px solid var(--line);border-radius:12px;background:#fff}
+.save-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.save-actions .tool-btn{text-decoration:none;display:inline-flex;align-items:center}
+.save-status{margin:14px 0 0;padding:11px 14px;border-radius:12px;background:var(--surface2);
+color:var(--ink)!important;font-weight:700}
+.save-sheet img.highlight{outline:3px solid var(--accent);outline-offset:2px}
+/* 優惠券 */
+.verdict{border-radius:16px;padding:18px;margin:16px 0;border:2px solid var(--line)}
+.verdict h3{margin:0 0 4px;font-size:1.25rem}
+.verdict p{margin:0;color:var(--muted)}
+.verdict.ok{border-color:var(--green)}.verdict.ok h3{color:var(--green)}
+.verdict.caution{border-color:var(--amber)}.verdict.caution h3{color:var(--amber)}
+.verdict.stop{border-color:var(--red)}.verdict.stop h3{color:var(--red)}
+.rule{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rule:last-child{border-bottom:0}
+.dot{flex:0 0 auto;width:14px;height:14px;border-radius:50%;margin-top:7px}
+.dot.ok{background:var(--green)}.dot.caution{background:var(--amber)}.dot.stop{background:var(--red)}.dot.info{background:var(--teal)}
+.rule .kw{background:var(--surface2);border-radius:6px;padding:1px 7px;font-size:.92em}
+.rule p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+.examples{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+/* 教學步驟 */
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.steps>li{counter-increment:s;display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+ol.steps>li:last-child{border-bottom:0}
+ol.steps>li::before{content:counter(s);flex:0 0 auto;width:38px;height:38px;border-radius:50%;
+background:var(--accent);color:var(--accent-ink);font-weight:900;display:grid;place-items:center;font-size:1.05rem}
+ol.steps h3{margin:4px 0 6px;font-size:1.08rem}
+ol.steps p,ol.steps li{color:var(--muted)}
+ol.steps p{margin:0 0 6px}
+ol.steps ul{margin:4px 0;padding-left:1.2em}
+ol.steps b{color:var(--ink)}
+.kbd{background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-weight:700;color:var(--ink);white-space:nowrap}
+.pack-row{display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.pack-row:last-child{border-bottom:0}
+.pack-row .k{font-weight:800;font-size:.93rem}
+.pack-row .k small{display:block;color:var(--muted);font-weight:500}
+.pack-row output{font-size:1.08rem;font-weight:700;word-break:break-all}
+.pack-row output:empty::before{content:"（尚未填）";color:var(--muted);font-weight:400;font-size:.95rem}
+.copy-mini{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-weight:800;min-height:40px}
+table{width:100%;border-collapse:collapse;font-size:.96rem}
+th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.88rem;color:var(--muted)}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:9px 0 9px 34px;position:relative;border-bottom:1px solid var(--line)}
+ul.tick li:last-child{border-bottom:0}
+ul.tick li::before{content:"✓";position:absolute;left:4px;top:9px;width:22px;height:22px;border-radius:7px;
+background:var(--surface2);color:var(--accent);font-weight:900;display:grid;place-items:center;font-size:.85rem}
+ul.tick span{color:var(--muted)}
+.decide{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.decide .panel{margin:0}
+.decide h3{margin:0 0 6px}
+.decide p{color:var(--muted);margin:0 0 10px;font-size:.95rem}
+footer{padding:40px 0 56px;color:var(--muted);font-size:.9rem}
+footer li{margin-bottom:5px}
+@media (max-width:760px){
+.pain,.decide{grid-template-columns:1fr}
+.grid2{grid-template-columns:1fr}
+.pack-row{grid-template-columns:1fr auto}
+.pack-row .k{grid-column:1/-1}
+.hero{padding-top:30px}
+table,thead,tbody,tr,th,td{display:block}
+thead{display:none}
+tr{border-bottom:1px solid var(--line);padding:10px 0}
+td{border:0;padding:3px 0}
+td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;color:var(--muted)}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#top">HairLink</a>
+<a href="#card">溝通卡</a>
+<a href="#match">方案對照</a>
+<a href="#coupon">優惠券</a>
+<a href="#tutorial">預約教學</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<h1>不會日文，<br>也能在日本<span class="jp">安心做頭髮</span>。</h1>
+<p class="lead">勾選你想做的項目（剪、染、燙、護髮都可以），馬上產生日文溝通卡，還會幫你拼好在 HOT PEPPER 上要找的方案名稱。預約前檢查優惠券、到店出示溝通卡，就這麼簡單。</p>
+<div class="hero-cta">
+<a class="btn primary" href="#card">做我的溝通卡</a>
+<a class="btn" href="#match">看方案對照表</a>
+<a class="btn" href="#coupon">檢查優惠券</a>
+</div>
+<div class="pain">
+<div><b>1．先勾選</b><span>在溝通卡勾剪、染、燙、護髮與髮況，馬上產生日文。</span></div>
+<div><b>2．再對照預約</b><span>溝通卡下方會拼出 HOT PEPPER 方案名稱，複製去搜尋、比價、選券。</span></div>
+<div><b>3．到店出示</b><span>下載溝通卡圖片存相簿，現場直接給設計師看，再加一張參考照片。</span></div>
+</div>
+</div></header>
+
+<main class="wrap">
+
+<!-- ============ 溝通卡 ============ -->
+<section id="card">
+<div class="sec-head">
+
+<h2>日文髮型溝通卡</h2>
+<p>勾選你的髮況與想要的髮型，就會即時產生一張日文卡。每個選項都是「中文（日文）」對照，燙髮與護髮也照日本沙龍菜單的叫法分。做好後下載圖片存進相簿，現場直接出示。</p>
+</div>
+<div class="grid2">
+<div class="panel" id="card-form"></div>
+<div>
+<div class="card-preview" id="card-preview" data-size="m" aria-live="polite"></div>
+<div class="toolbar">
+<button class="tool-btn primary" id="copy-card" type="button">複製日文（可貼備註）</button>
+<button class="tool-btn" id="download-card" type="button">下載圖片（存相簿）</button>
+<button class="tool-btn" id="size-card" type="button" aria-pressed="false">放大字體</button>
+<button class="tool-btn" id="reset-card" type="button">全部重選</button>
+<span class="copied" id="card-copied" hidden>已複製 ✓</span>
+<span class="copied" id="download-status" hidden></span>
+</div>
+<div class="save-overlay" id="save-overlay" hidden>
+<div class="save-sheet" role="dialog" aria-modal="true" aria-labelledby="save-title">
+<h3 id="save-title">儲存溝通卡圖片</h3>
+<p id="save-desc">圖片已產生。按下方按鈕儲存圖片，也可以直接<b>長按下方圖片 → 儲存到照片／相簿</b>。</p>
+<img id="save-img" alt="日文髮型溝通卡圖片，長按可儲存到相簿">
+<p class="save-status" id="save-status" aria-live="polite" hidden></p>
+<div class="save-actions">
+<button class="tool-btn primary" id="save-link" type="button">下載 PNG</button>
+<button class="tool-btn" id="close-save" type="button">關閉</button>
+</div>
+</div>
+</div>
+<p class="hint">預約時不用把整張卡貼進備註欄——備註用下方「預約備註」勾幾句就好，髮型細節現場出示這張卡。下載圖片存進相簿，沒網路也能出示。</p>
+<div class="warn" style="margin-bottom:0">
+<b>在 HOT PEPPER 上找這個方案：</b>
+<div id="menu-kw" style="font-size:1.25rem;font-weight:900;margin:6px 0;word-break:break-all">先在左邊勾選「想做的項目」</div>
+<div class="toolbar" style="margin-top:6px">
+<button class="tool-btn" id="copy-kw" type="button">複製方案名稱</button>
+<span class="copied" id="kw-copied" hidden>已複製 ✓</span>
+</div>
+<p class="hint" style="margin-bottom:0">HOT PEPPER 的優惠券名稱就是把項目用「＋」串起來，例如「カット＋カラー＋トリートメント」＝剪＋染＋護。複製上面這串，貼到店家的クーポン（優惠券）頁面對照找最接近的方案即可。</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ 方案對照 ============ -->
+<section id="match">
+<div class="sec-head">
+<h2>預約時怎麼對照？看這張表就夠</h2>
+<p>不會很難：HOT PEPPER 的方案名稱就是項目名稱用「＋」連起來，你勾了什麼，就找寫著那幾個字的券。下面是每個項目的日文寫法，找券時認字對照即可。</p>
+</div>
+<div class="panel">
+<table>
+<thead><tr><th>你想做的</th><th>HOT PEPPER 上寫</th><th>找券時注意</th></tr></thead>
+<tbody>
+<tr><td data-l="你想做的"><b>剪髮</b></td><td data-l="HOT PEPPER 上寫">カット</td><td data-l="注意">只修瀏海是「前髪カット」，通常另外計價。</td></tr>
+<tr><td data-l="你想做的"><b>染髮</b></td><td data-l="HOT PEPPER 上寫">カラー</td><td data-l="注意">漂髮是「ブリーチ」，漂＋染是「ダブルカラー」；蓋白髮是「白髪染め」。</td></tr>
+<tr><td data-l="你想做的"><b>冷燙</b></td><td data-l="HOT PEPPER 上寫">コールドパーマ（常只寫パーマ）</td><td data-l="注意">券上只寫「パーマ」多半是冷燙，不確定就預約時在備註問。</td></tr>
+<tr><td data-l="你想做的"><b>熱燙</b></td><td data-l="HOT PEPPER 上寫">デジタルパーマ</td><td data-l="注意">也可能寫「デジパ」。捲度靠現場溝通，帶照片最準。</td></tr>
+<tr><td data-l="你想做的"><b>縮毛矯正（拉直）</b></td><td data-l="HOT PEPPER 上寫">縮毛矯正／酸性ストレート</td><td data-l="注意">時間長、價格高，行程至少留 3 小時。</td></tr>
+<tr><td data-l="你想做的"><b>護髮</b></td><td data-l="HOT PEPPER 上寫">トリートメント</td><td data-l="注意">高階一點的叫「髪質改善トリートメント」，價格差很多，看清楚再選。單做護髮的券比較少，多半是加在剪／染方案裡。</td></tr>
+<tr><td data-l="你想做的"><b>頭皮 SPA</b></td><td data-l="HOT PEPPER 上寫">ヘッドスパ</td><td data-l="注意">放鬆頭皮的療程，常和護髮一起賣。</td></tr>
+<tr><td data-l="你想做的"><b>洗＋吹</b></td><td data-l="HOT PEPPER 上寫">シャンプー・ブロー</td><td data-l="注意">「込み」＝包含在價格內；「なし」＝不含；「別途」＝另外收費。</td></tr>
+<tr><td data-l="你想做的"><b>造型（綁髮）</b></td><td data-l="HOT PEPPER 上寫">ヘアセット</td><td data-l="注意">造型專門店常不含洗髮，想洗＋吹＋綁找一般沙龍。</td></tr>
+<tr><td data-l="你想做的"><b>指定設計師</b></td><td data-l="HOT PEPPER 上寫">指名料</td><td data-l="注意">指定設計師的費用；券寫「指名限定」就一定要選那位。</td></tr>
+<tr><td data-l="你想做的"><b>長髮加價</b></td><td data-l="HOT PEPPER 上寫">ロング料金</td><td data-l="注意">頭髮長過肩下／胸下常要加價，預算多抓一點。</td></tr>
+</tbody>
+</table>
+<p class="hint" style="margin-bottom:0">例：想剪＋染＋護，就找「カット＋カラー＋トリートメント」的券；想燙＋護，就找「パーマ＋トリートメント」。找不到完全一樣的組合也沒關係，選最接近的，差的項目現場再加購，先用溝通卡確認總價。</p>
+</div>
+</section>
+
+<!-- ============ 優惠券檢查器 ============ -->
+<section id="coupon">
+<div class="sec-head">
+
+<h2>HOT PEPPER 優惠券檢查器</h2>
+<p>選好券先別急著預約：把券的日文（方案名稱＋利用条件）貼進來，這裡會逐條翻成中文，告訴你觀光客能不能用、有沒有加價陷阱。</p>
+</div>
+<div class="panel">
+<label class="f" for="coupon-input">貼上優惠券日文（方案名稱＋利用条件一起貼最準）</label>
+<textarea id="coupon-input" rows="4" placeholder="例：カット＋カラー＋トリートメント ¥8,800／日本在住の方限定・ロング料金別途"></textarea>
+<div class="examples">
+<span class="hint" style="align-self:center">沒券可貼？試範例：</span>
+<button class="tool-btn" type="button" data-example="0">範例一：新規染剪護</button>
+<button class="tool-btn" type="button" data-example="1">範例二：藏地雷的券</button>
+<button class="tool-btn" type="button" data-example="2">範例三：平日學生券</button>
+</div>
+<div class="group">
+<h3>或直接點你看到的字 <small>（可複選）</small></h3>
+<div class="chips" id="coupon-chips"></div>
+</div>
+<div id="coupon-result" aria-live="polite"></div>
+<p class="hint">最後是否接受以店家為準。不確定時，換一張沒有限制字樣的券最保險。</p>
+</div>
+</section>
+
+<!-- ============ 教學＋註冊包 ============ -->
+<section id="tutorial">
+<div class="sec-head">
+
+<h2>HOT PEPPER 預約教學＋註冊包</h2>
+<p>只想找中文可溝通的精選店，用 Japan Salon Booking 或 SAKURA 更省事；想找特定店家、比價、用優惠券，就用 HOT PEPPER，照下面步驟走。</p>
+</div>
+
+<div class="decide" style="margin-bottom:16px">
+<div class="panel"><h3>想省事、要中文</h3><p>Japan Salon Booking：繁中預約，可依語言／髮質篩選。</p><a href="https://www.japan-salon-booking.com/zh-tw" target="_blank" rel="noopener">japan-salon-booking.com →</a></div>
+<div class="panel"><h3>想先線上諮詢</h3><p>SAKURA Beauty Bookings：主打免日文溝通，東京／大阪／京都／福岡為主。</p><a href="https://sakurabb.com/zh-Hant" target="_blank" rel="noopener">sakurabb.com →</a></div>
+<div class="panel"><h3>想找特定店／比價</h3><p>HOT PEPPER Beauty：店數最多、能看評價與作品、能用優惠券，介面是日文。</p><a href="https://beauty.hotpepper.jp/" target="_blank" rel="noopener">beauty.hotpepper.jp →</a></div>
+</div>
+
+<div class="panel">
+<h3 style="margin-top:0">註冊包：先把資料備好，註冊時直接複製貼上</h3>
+<p class="hint" style="margin-top:0">姓名直接用<b>護照英文名</b>就好，不用把中文名翻成日文讀音。HOT PEPPER 的フリガナ欄位只收片假名，下方會幫你把護照英文名轉好，註冊時複製貼上即可。</p>
+<div class="grid2">
+<div>
+<label class="f" for="name-en">護照英文名（照護照拼法，姓＋名）</label>
+<input type="text" id="name-en" placeholder="例：CHEN HSIAO-MING" autocomplete="off">
+<p class="hint">照護照上的拼法打，不要自己改拼音。下方會產生フリガナ要填的片假名，和お名前要填的英文大寫。</p>
+</div>
+<div>
+<label class="f" for="birth">生日</label>
+<input type="date" id="birth">
+<p class="hint">HOT PEPPER 註冊會問生日；轉成日本常用的年／月／日格式給你對照填。</p>
+</div>
+<div>
+<label class="f" for="phone-note">電話怎麼填？</label>
+<select id="phone-note">
+<option value="">先看說明再決定</option>
+<option value="jp">我有日本門號（eSIM／門號）</option>
+<option value="tw">只有台灣門號</option>
+<option value="hotel">想填飯店電話</option>
+</select>
+<p class="hint" id="phone-hint">電話欄位是觀光客最常卡住的地方，選你的情況看建議。</p>
+</div>
+</div>
+<div style="margin-top:10px" id="pack"></div>
+<p class="hint">如果お名前欄位不接受英文，那一欄改填中文漢字原字即可。到店出示預約截圖＋護照報到最快。</p>
+<p class="hint">填飯店電話註冊的人不少，但無故取消、店家聯絡不到人會害帳號被停用。填了就務必準時，不能去要提前取消。</p>
+</div>
+
+<div class="panel">
+<h3 style="margin-top:0">預約備註模板產生器</h3>
+<p class="hint" style="margin-top:0">勾選後複製，貼進 HOT PEPPER 的備註（ご要望・ご相談）欄。只勾真的需要的就好；髮型細節現場出示溝通卡。</p>
+<div id="note-chips"></div>
+<label class="f" for="note-out" style="margin-top:14px">產生的日文備註 <span class="hint" id="note-count"></span></label>
+<textarea id="note-out" rows="4" readonly></textarea>
+<div class="toolbar">
+<button class="tool-btn primary" id="copy-note" type="button">複製備註</button>
+<span class="copied" id="note-copied" hidden>已複製 ✓</span>
+</div>
+</div>
+
+<div class="panel">
+<h3 style="margin-top:0">HOT PEPPER 預約步驟</h3>
+<ol class="steps">
+<li><div><h3>用電腦＋Chrome 網頁翻譯，不要用 App</h3>
+<p>用電腦開 Chrome 的網頁翻譯操作最順，App 是日文介面、文字也不能複製翻譯。看不懂的方案文字，複製到上面的優惠券檢查器。</p></div></li>
+<li><div><h3>註冊 Recruit ID</h3>
+<p>用 Email 註冊，<span class="kbd">お名前</span>填護照英文名、<span class="kbd">フリガナ</span>填上方產生的片假名，再填生日與電話。</p></div></li>
+<li><div><h3>搜尋店家：地區／車站＋關鍵字</h3>
+<p>先選地區或最近車站。想找能溝通的店，可搜關鍵字<span class="kbd">中国語対応</span>或<span class="kbd">英語対応</span>。挑店可先看評分與評價數，再看設計師作品照是不是你喜歡的風格。</p></div></li>
+<li><div><h3>選優惠券（方案）——先檢查再選</h3>
+<p>點進<span class="kbd">クーポン</span>，用溝通卡下方的方案名稱對照找券，再把<span class="kbd">利用条件</span>貼到優惠券檢查器。特別注意是否含洗髮／吹整／護髮，以及長髮加價（ロング料金）、指名費（指名料）。</p></div></li>
+<li><div><h3>選設計師與時段</h3>
+<p>指定設計師可能另收指名料，方案有寫「指名限定」就一定要選那位。時段選好後，行程前後預留緩衝——染剪護常要 2–3 小時，不要排在趕飛機或訂好餐廳之前。</p></div></li>
+<li><div><h3>填備註，送出預約</h3>
+<p>把上方產生的日文備註貼進備註欄。送出後確認收到確認信，截圖存好預約編號、店名、地址與時間。</p></div></li>
+<li><div><h3>取消與遲到</h3>
+<p>取消期限與取消費<b>各店不同</b>，常見是前一天前可線上取消，逾時要打電話，所以更要提早決定。遲到可能縮短服務或視同取消。</p></div></li>
+<li><div><h3>到店當天</h3>
+<p>出示預約截圖報到，把溝通卡＋參考照片給設計師看。付款方式因店而異，沒寫清楚就先備好現金。</p></div></li>
+</ol>
+</div>
+</section>
+
+<footer>
+<p>HairLink Japan 是給台灣旅客的個人小工具，與 HOT PEPPER Beauty 及各沙龍無合作關係。日文句子為溝通輔助，最終髮型、價格與優惠券資格以店家現場說明為準。填寫的資料只在這一頁運算，不會送出或儲存。</p>
+</footer>
+</main>
+
+<script>
+"use strict";
+function $(s){return document.querySelector(s)}
+function copyText(t,flagEl){
+function done(){ if(flagEl){flagEl.hidden=false; setTimeout(function(){flagEl.hidden=true},2000);}}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback()});}
+else fallback();
+function fallback(){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();
+try{document.execCommand("copy")}catch(e){} ta.remove(); done();}
+}
+
+/* ================= 溝通卡 ================= */
+var CARD_GROUPS=[
+{id:"service",title:"想做的項目",mode:"multi",opts:[
+["カットをお願いします。","剪髮"],["カラーをお願いします。","染髮"],
+["パーマをお願いします。","燙髮"],["トリートメントをお願いします。","護髮"],
+["ヘッドスパをお願いします。","頭皮 SPA"],
+["ヘアセットをお願いします。","造型（綁髮）"],["シャンプーとブローのみお願いします。","只洗＋吹整"]]},
+{id:"hair",title:"我的髮質",mode:"multi",opts:[
+["髪が細いです。","髮絲細軟"],["髪が太くて多いです。","髮量多、髮絲粗"],
+["くせ毛です。","自然捲"],["髪が広がりやすいです。","容易毛躁澎起"],
+["頭皮が敏感です。","頭皮敏感"],["カラー剤で頭皮がしみやすいです。","染劑容易刺痛頭皮"]]},
+{id:"history",title:"漂染與受損史",small:"設計師最需要知道的",mode:"multi",opts:[
+["ブリーチをしたことがあります。","漂過頭髮"],["ブリーチはしたことがありません。","從沒漂過"],
+["黒染めをしたことがあります。","染過黑髮"],["縮毛矯正をしています。","做過縮毛矯正／離子燙"],
+["髪がかなり傷んでいます。","受損嚴重"],["少し傷んでいます。","輕微受損"],
+["最後にカラーをしたのは3か月以上前です。","上次染髮是 3 個月前以上"]]},
+{id:"cut",title:"剪髮長度",mode:"single",opts:[
+["長さは変えず、毛先だけ整えてください。","長度不變，只修髮尾"],
+["3cmくらい切ってください。","剪短約 3 公分"],["5cmくらい切ってください。","剪短約 5 公分"],
+["10cmくらい切ってください。","剪短約 10 公分"],["肩くらいの長さにしてください。","剪到肩膀長度"],
+["あごくらいの長さにしてください。","剪到下巴長度"],["鎖骨くらいの長さにしてください。","剪到鎖骨長度"]]},
+{id:"bangs",title:"瀏海",mode:"single",opts:[
+["前髪は切らないでください。","不要剪瀏海"],["前髪を少しだけ切ってください。","瀏海修一點就好"],
+["前髪を作ってください。","想剪瀏海"],["前髪は目にかからない長さにしてください。","瀏海不要遮到眼睛"]]},
+{id:"style",title:"想要的感覺",mode:"multi",opts:[
+["すいて軽くしてください。","打薄、變輕盈"],["重めに残してください。","保留厚重感"],
+["レイヤーを入れてください。","加層次"],["レイヤーは入れないでください。","不要層次"],
+["まとまりやすくしてください。","好整理、不亂翹"],["小顔に見えるようにしてください。","顯臉小"],
+["写真のような髪型にしたいです。","想做成照片那樣"],["おすすめにお任せします。","交給設計師推薦"]]},
+{id:"color",title:"染髮顏色",mode:"multi",
+note:"<b>顏色用「深淺＋色系」溝通最準</b>，實際效果看你現在的底色與有沒有漂過。帶一張想要的髮色照片一起給設計師看。",
+opts:[
+["黒に近い暗めのブラウンにしたいです。","黑茶色"],
+["暗めのブラウンにしたいです。","深棕色"],["明るめのブラウンにしたいです。","淺棕色"],
+["アッシュ系にしたいです。","霧感灰棕"],["ベージュ系にしたいです。","奶茶米色系"],
+["ピンクブラウンにしたいです。","粉棕色"],["今より少し明るくしたいです。","比現在亮一點"],
+["今より少し暗くしたいです。","比現在暗一點"],["白髪を染めたいです。","想蓋白髮"],
+["ブリーチはしたくありません。","不想漂髮"],["色落ちしても汚くならない色がいいです。","退色後也不要難看"]]},
+{id:"permMethod",title:"燙髮方式",small:"日本菜單就是這樣分",mode:"single",
+note:"<b>日本沙龍不照「韓系鬆軟燙／羊毛捲」這種叫法分類。</b>先選做法（冷燙／熱燙／縮毛矯正），再選捲度大小，最後帶參考照片給設計師看。不確定哪種適合你的髮質，就選「想先諮詢」，不要硬選。",
+opts:[
+["コールドパーマをお願いします。","冷燙"],
+["デジタルパーマをお願いします。","熱燙（數位燙）"],
+["縮毛矯正をお願いします。","縮毛矯正（拉直）"],
+["パーマの種類は、髪質に合うものを相談したいです。","不確定，想先諮詢"]]},
+{id:"permCurl",title:"捲度大小",small:"選縮毛矯正就不用選這區",mode:"single",opts:[
+["大きなウェーブにしたいです。","大捲波浪"],
+["中くらいのカールにしたいです。","中捲"],
+["小さめのカールにしたいです。","小捲"],
+["細かいカールを全体にかけたいです。","細小捲（羊毛捲感）"],
+["ゆるやかで自然なカールにしたいです。","鬆軟自然捲度"],
+["しっかりカールが残るようにしたいです。","捲度明顯、持久"]]},
+{id:"permPart",title:"燙的部位與整理",mode:"multi",opts:[
+["毛先だけパーマをかけたいです。","只燙髮尾"],
+["前髪パーマをかけたいです。","瀏海燙"],
+["根元はふんわりさせてください。","髮根蓬鬆"],
+["朝のスタイリングが楽になるようにしたいです。","早上好整理為主"]]},
+{id:"treatment",title:"護髮",small:"想加護髮再勾這區",mode:"multi",
+note:"護髮在 HOT PEPPER 上寫「<b>トリートメント</b>」，多半加在剪／染／燙方案裡一起賣。先勾你想要的效果，現場再確認加多少錢、要多花多少時間。",
+opts:[
+["トリートメントも追加したいです。","想加護髮"],
+["髪が乾燥してパサついています。","頭髮乾燥毛躁"],
+["ツヤのある、まとまりやすい髪にしたいです。","想要光澤柔順"],
+["髪質改善トリートメントに興味があります。","想了解髮質改善護髮"],
+["ヘッドスパも追加したいです。","想加頭皮 SPA"],
+["トリートメントは、予算内でおすすめを教えてください。","護髮請推薦預算內的"],
+["時間がないので、短時間のトリートメントがいいです。","時間不多，護髮要快一點"],
+["トリートメントは不要です。","不需要護髮"]]},
+{id:"care",title:"整理習慣與禁忌",mode:"multi",opts:[
+["ドライヤーで乾かすだけです。スタイリングは苦手です。","只會吹乾，不會造型"],
+["アイロンは使いません。","不用電棒／離子夾"],["毎日アイロンを使います。","每天用電棒"],
+["結べる長さにしてください。","要能綁起來"],["耳にかけられるようにしてください。","要能塞耳後"],
+["仕事で明るい髪色はできません。","工作不能染太亮"],["予算は1万円以内です。","預算 1 萬日圓內"]]},
+{id:"extra",title:"其他想先說的",mode:"multi",opts:[
+["簡単な日本語なら話せます。ゆっくり話してください。","簡單日文可以，請慢慢說"],
+["翻訳アプリを使います。","會用翻譯軟體"],
+["始める前に、合計金額を教えてください。","開始前想先確認總價"],
+["商品の購入は考えていません。","不想被推銷產品"],
+["静かに過ごしたいです。","想安靜休息"],
+["友達が一緒に待ってもいいですか。","朋友可否同行等候"],
+["大きな荷物を置く場所はありますか。","有地方放行李嗎"],
+["クレジットカードは使えますか。","可以刷卡嗎"]]}
+];
+var cardState={}, optEls={};
+var formEl=$("#card-form");
+function refreshGroup(g){
+g.opts.forEach(function(o){
+var on=cardState[g.id].indexOf(o[0])>=0;
+(optEls[g.id+"|"+o[0]]||[]).forEach(function(el){el.setAttribute("aria-pressed",on?"true":"false")});
+});
+}
+function groupById(id){return CARD_GROUPS.filter(function(g){return g.id===id})[0]}
+function toggleOpt(g,ja){
+var i=cardState[g.id].indexOf(ja);
+if(g.mode==="single")cardState[g.id]=(i>=0)?[]:[ja];
+else if(i>=0)cardState[g.id].splice(i,1);
+else cardState[g.id].push(ja);
+/* 縮毛矯正（拉直）與捲度互斥，避免卡上自相矛盾 */
+if(g.id==="permMethod"&&cardState.permMethod.join("").indexOf("縮毛矯正")===0){
+cardState.permCurl=[];refreshGroup(groupById("permCurl"));
+}
+if(g.id==="permCurl"&&cardState.permCurl.length&&cardState.permMethod.join("").indexOf("縮毛矯正")===0){
+cardState.permMethod=[];refreshGroup(groupById("permMethod"));
+}
+/* 「不需要護髮」與其他護髮選項互斥 */
+var NO_TREAT="トリートメントは不要です。";
+if(g.id==="treatment"&&ja===NO_TREAT&&cardState.treatment.indexOf(NO_TREAT)>=0){
+cardState.treatment=[NO_TREAT];
+}
+if(g.id==="treatment"&&ja!==NO_TREAT&&cardState.treatment.indexOf(NO_TREAT)>=0){
+cardState.treatment=cardState.treatment.filter(function(t){return t!==NO_TREAT});
+}
+refreshGroup(g);
+renderCard();
+}
+CARD_GROUPS.forEach(function(g){
+cardState[g.id]=[];
+var div=document.createElement("div"); div.className="group";
+div.innerHTML="<h3>"+g.title+(g.small?" <small>"+g.small+"</small>":"")+(g.mode==="single"?" <small>（單選）</small>":"")+"</h3>";
+if(g.note){var n=document.createElement("p"); n.className="group-note"; n.innerHTML=g.note; div.appendChild(n);}
+var chips=document.createElement("div"); chips.className="chips";
+g.opts.forEach(function(o){
+var b=document.createElement("button"); b.type="button"; b.setAttribute("aria-pressed","false");
+b.className="chip";
+b.innerHTML=o[1]+'<span class="jp">（'+o[0].replace(/。$/,"")+"）</span>";
+chips.appendChild(b);
+var key=g.id+"|"+o[0];
+(optEls[key]=optEls[key]||[]).push(b);
+b.addEventListener("click",function(){toggleOpt(g,o[0])});
+});
+div.appendChild(chips); formEl.appendChild(div);
+});
+/* 自己補充一句：不做自動翻譯，避免翻錯；引導用簡單英文 */
+var customNote="";
+var cdiv=document.createElement("div"); cdiv.className="group";
+cdiv.innerHTML='<h3>自己補充一句 <small>（選填，不會自動翻譯）</small></h3>'+
+'<p class="group-note">上面沒有的需求才寫這裡，建議用<b>簡單英文短句</b>，現場配合翻譯軟體給設計師看。</p>';
+var cin=document.createElement("input"); cin.type="text"; cin.id="custom-note"; cin.maxLength=80;
+cin.placeholder="例：Please keep my sideburns.";
+cin.setAttribute("aria-label","自己補充一句（簡單英文）");
+cin.addEventListener("input",function(){customNote=cin.value.trim();renderCard();});
+cdiv.appendChild(cin); formEl.appendChild(cdiv);
+var ZH_OF={}; CARD_GROUPS.forEach(function(g){g.opts.forEach(function(o){ZH_OF[o[0]]=o[1]})});
+function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+var SIMPLE_JA="簡単な日本語なら話せます。ゆっくり話してください。";
+function greeting(){
+if(cardState.extra.indexOf(SIMPLE_JA)>=0)return{
+ja:"こんにちは。台湾から来ました。簡単な日本語なら話せます。ゆっくり話してください。このカードも見てください。翻訳アプリも使えます。",
+zh:"你好，我從台灣來，會一點簡單日文，請慢慢說，也請看這張卡，可以用翻譯軟體溝通。"};
+return{
+ja:"こんにちは。台湾から来ました。日本語が話せないので、このカードを見てください。翻訳アプリも使えます。",
+zh:"你好，我從台灣來，不會說日文，請看這張卡，也可以用翻譯軟體溝通。"};
+}
+function cardLines(){
+var lines=[];
+CARD_GROUPS.forEach(function(g){cardState[g.id].forEach(function(ja){
+if(ja!==SIMPLE_JA)lines.push({ja:ja,zh:ZH_OF[ja]})})});
+if(customNote)lines.push({ja:"その他希望："+customNote,zh:"自己補充（未翻譯）"});
+return lines;
+}
+function renderCard(){
+var lines=cardLines(), el=$("#card-preview");
+var gr=greeting();
+var html='<div class="hello"><b>'+esc(gr.ja)+'</b><br>'+esc(gr.zh)+'</div>';
+if(!lines.length) html+='<p class="empty">← 先在左邊勾選你的需求，這裡會產生日文卡。</p>';
+lines.forEach(function(l){html+='<div class="card-line"><div class="ja">'+esc(l.ja)+'</div><div class="zh">'+esc(l.zh)+"</div></div>"});
+el.innerHTML=html;
+}
+var MENU_KW={
+"カットをお願いします。":"カット",
+"カラーをお願いします。":"カラー",
+"パーマをお願いします。":"パーマ",
+"トリートメントをお願いします。":"トリートメント",
+"ヘッドスパをお願いします。":"ヘッドスパ",
+"ヘアセットをお願いします。":"ヘアセット",
+"シャンプーとブローのみお願いします。":"シャンプー・ブロー"
+};
+function menuKeyword(){
+var kws=cardState.service.map(function(ja){return MENU_KW[ja]}).filter(Boolean);
+/* 勾了護髮需求但沒勾項目，也把トリートメント帶進方案名稱 */
+if(cardState.treatment&&cardState.treatment.length&&
+cardState.treatment.indexOf("トリートメントは不要です。")<0&&
+kws.indexOf("トリートメント")<0&&
+cardState.treatment.some(function(t){return t.indexOf("トリートメント")>=0||t.indexOf("髪質改善")>=0}))
+kws.push("トリートメント");
+if(cardState.permMethod&&cardState.permMethod.length){
+var m=cardState.permMethod[0];
+var mk=m.indexOf("デジタル")===0?"デジタルパーマ":(m.indexOf("縮毛矯正")===0?"縮毛矯正":null);
+if(mk){var pi=kws.indexOf("パーマ"); if(pi>=0)kws[pi]=mk; else kws.push(mk);}
+}
+return kws.join("＋");
+}
+function renderMenuKw(){
+var kw=menuKeyword();
+$("#menu-kw").textContent=kw||"先在左邊勾選「想做的項目」";
+}
+var _renderCard=renderCard;
+renderCard=function(){_renderCard();renderMenuKw();};
+renderCard();
+$("#copy-kw").addEventListener("click",function(){
+var kw=menuKeyword(); if(kw)copyText(kw,$("#kw-copied"));
+});
+$("#copy-card").addEventListener("click",function(){
+var t=greeting().ja+"\n"+
+cardLines().map(function(l){return l.ja}).join("\n");
+copyText(t,$("#card-copied"));
+});
+$("#download-card").addEventListener("click",function(){
+var W=1080,PAD=80,CW=W-PAD*2;
+var cv=document.createElement("canvas"),ctx=cv.getContext("2d");
+function font(px,bold){return (bold?"800 ":"400 ")+px+'px "Hiragino Sans","Noto Sans TC","PingFang TC",sans-serif'}
+function wrap(text,px,bold){
+ctx.font=font(px,bold);var out=[],cur="";
+for(var i=0;i<text.length;i++){
+if(ctx.measureText(cur+text[i]).width>CW&&cur){out.push(cur);cur=text[i];}
+else cur+=text[i];
+}
+if(cur)out.push(cur);return out;
+}
+var blocks=[];
+wrap(greeting().ja,44,true)
+.forEach(function(t){blocks.push({t:t,px:44,bold:true,color:"#1c1418",lh:64})});
+wrap(greeting().zh,32,false)
+.forEach(function(t){blocks.push({t:t,px:32,bold:false,color:"#8a707b",lh:46})});
+blocks.push({rule:true,lh:44});
+var lines=cardLines();
+if(!lines.length)blocks.push({t:"（尚未勾選需求）",px:36,bold:false,color:"#8a707b",lh:52});
+lines.forEach(function(l){
+wrap(l.ja,48,true).forEach(function(t){blocks.push({t:t,px:48,bold:true,color:"#1c1418",lh:68})});
+wrap(l.zh,32,false).forEach(function(t){blocks.push({t:t,px:32,bold:false,color:"#8a707b",lh:46,after:22})});
+});
+blocks.push({t:"HairLink Japan",px:28,bold:true,color:"#c9184a",lh:40,before:26});
+var H=PAD*2+blocks.reduce(function(a,b){return a+b.lh+(b.after||0)+(b.before||0)},0);
+cv.width=W;cv.height=H;
+ctx.fillStyle="#ffffff";ctx.fillRect(0,0,W,H);
+ctx.fillStyle="#c9184a";ctx.fillRect(0,0,W,18);
+ctx.strokeStyle="#1c1418";ctx.lineWidth=4;ctx.strokeRect(2,2,W-4,H-4);
+var y=PAD;
+blocks.forEach(function(b){
+y+=(b.before||0);
+if(b.rule){ctx.strokeStyle="#d9c3cb";ctx.lineWidth=3;ctx.setLineDash([10,8]);
+ctx.beginPath();ctx.moveTo(PAD,y+10);ctx.lineTo(W-PAD,y+10);ctx.stroke();ctx.setLineDash([]);}
+else{ctx.font=font(b.px,b.bold);ctx.fillStyle=b.color;ctx.textBaseline="top";ctx.fillText(b.t,PAD,y);}
+y+=b.lh+(b.after||0);
+});
+/* 同步產生 data URL 與 Blob，存起來給「下載 PNG」按鈕用。
+   注意：內嵌瀏覽器（iframe／App webview）常會默默擋掉 <a download>，
+   按了完全沒反應，所以下載改由按鈕的 JS 處理（見下方 save-link），
+   並且每一步都給畫面上的回饋，不再自動觸發下載。 */
+var dataUrl=cv.toDataURL("image/png");
+cardImageDataUrl=dataUrl;
+cardImageFile=null; cardImageBlob=null;
+try{
+var bin=atob(dataUrl.split(",")[1]),bytes=new Uint8Array(bin.length);
+for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+cardImageBlob=new Blob([bytes],{type:"image/png"});
+cardImageFile=new File([cardImageBlob],"hairlink-card.png",{type:"image/png"});
+}catch(e){}
+var img=$("#save-img"); img.src=dataUrl; img.classList.remove("highlight");
+var saveStatus=$("#save-status"); saveStatus.hidden=true; saveStatus.textContent="";
+/* 儲存只留一顆「下載 PNG」按鈕，依裝置自動選存法（見下方 save-link）：
+   手機跳出系統儲存視窗選「儲存影像」存相簿，電腦直接下載檔案。
+   說明文字跟著裝置換，讓使用者按之前就知道會發生什麼。 */
+var canShareFile=!!(cardImageFile&&navigator.canShare&&navigator.canShare({files:[cardImageFile]}));
+var coarse=!!(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches);
+$("#save-desc").innerHTML=(canShareFile&&coarse)
+?"圖片已產生。按「下載 PNG」，在跳出的視窗選「儲存影像」存到相簿。也可以直接<b>長按下方圖片 → 儲存到照片／相簿</b>。"
+:(coarse
+?"圖片已產生。按「下載 PNG」儲存；如果沒有跳出下載，<b>長按下方圖片 → 儲存到照片／相簿</b>也可以。"
+:"圖片已產生。按「下載 PNG」把圖片存到電腦。也可以在下方圖片上<b>按右鍵 → 另存圖片</b>。");
+$("#save-overlay").hidden=false;
+var status=$("#download-status");
+status.textContent="圖片已產生 ✓"; status.hidden=false;
+setTimeout(function(){status.hidden=true},4000);
+$("#save-link").focus();
+});
+var cardImageFile=null,cardImageBlob=null,cardImageDataUrl="";
+function showSaveStatus(msg,highlightImg){
+var s=$("#save-status"); s.textContent=msg; s.hidden=false;
+var img=$("#save-img");
+img.classList.toggle("highlight",!!highlightImg);
+/* 把提示捲進可視範圍，確保按了按鈕一定看得到回饋 */
+if(highlightImg)s.scrollIntoView({block:"nearest"});
+}
+function fallbackSaveHint(){
+showSaveStatus("如果沒有看到儲存視窗，請長按上方圖片 → 儲存到照片／相簿，這樣一定存得下來。",true);
+}
+$("#save-link").addEventListener("click",function(){
+if(!cardImageDataUrl){fallbackSaveHint();return;}
+/* 唯一一顆「下載 PNG」，依裝置自動選存法：
+   - 手機（觸控）且支援分享檔案 → 跳系統儲存視窗，選「儲存影像」存相簿。
+     手機上 <a download> 在 App 內嵌瀏覽器常被默默擋掉、按了沒反應，
+     這是手機上可靠的存相簿方式。分享必須在點擊當下同步呼叫，
+     檔案已在產生圖片時備好；被拒絕或取消都改顯示長按儲存提示。
+   - 電腦（或不支援分享檔案）→ Blob URL + download 屬性直接下載。
+     電腦瀏覽器常宣稱支援 canShare，但內嵌瀏覽器裡 navigator.share
+     實際叫不出來，所以電腦不走分享。 */
+var coarse=!!(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches);
+var canShareFile=!!(cardImageFile&&navigator.canShare&&navigator.canShare({files:[cardImageFile]}));
+if(coarse&&canShareFile&&typeof navigator.share==="function"){
+showSaveStatus("正在開啟儲存視窗…",false);
+try{
+navigator.share({files:[cardImageFile],title:"HairLink Japan 溝通卡"}).then(function(){
+showSaveStatus("在跳出的視窗選「儲存影像／儲存到相簿」即可。若剛才取消了，也可以長按上方圖片儲存。",true);
+},function(){fallbackSaveHint();});
+}catch(e){fallbackSaveHint();}
+return;
+}
+showSaveStatus("正在準備圖片…",false);
+try{
+var url=cardImageBlob?URL.createObjectURL(cardImageBlob):cardImageDataUrl;
+var a=document.createElement("a");
+a.href=url; a.download="hairlink-card.png";
+document.body.appendChild(a); a.click(); a.remove();
+if(cardImageBlob)setTimeout(function(){URL.revokeObjectURL(url)},4000);
+showSaveStatus("已開始下載 hairlink-card.png。如果沒有看到下載，請長按上方圖片 → 儲存到照片／相簿。",true);
+}catch(e){fallbackSaveHint();}
+});
+function closeSave(){$("#save-overlay").hidden=true;$("#download-card").focus();}
+$("#close-save").addEventListener("click",closeSave);
+$("#save-overlay").addEventListener("click",function(e){if(e.target===this)closeSave();});
+document.addEventListener("keydown",function(e){
+if(e.key==="Escape"&&!$("#save-overlay").hidden)closeSave();
+});
+$("#size-card").addEventListener("click",function(){
+var el=$("#card-preview"), big=el.dataset.size!=="l";
+el.dataset.size=big?"l":"m";
+this.textContent=big?"縮小字體":"放大字體";
+this.setAttribute("aria-pressed",big?"true":"false");
+el.scrollIntoView({block:"nearest"});
+});
+$("#reset-card").addEventListener("click",function(){
+CARD_GROUPS.forEach(function(g){cardState[g.id]=[]});
+formEl.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});
+customNote="";cin.value="";
+renderCard();
+});
+
+/* ================= 優惠券檢查器 ================= */
+var RULES=[
+{kw:["日本在住","在住の方","在住者"],level:"stop",title:"日本在住限定",zh:"只給住在日本的人。觀光客不符合資格，到店可能被拒用，或被加收費用。不要選這張，換一張沒有這行字的券。"},
+{kw:["学生限定","学割","学生証"],level:"stop",title:"學生限定",zh:"需要出示日本學生證，台灣學生證通常不算。觀光客不要選。"},
+{kw:["U24","24歳以下","25歳以下","29歳以下"],level:"caution",title:"年齡限定",zh:"有年齡上限，店家可能核對證件。年齡符合、護照能證明再選，不符合就換券。"},
+{kw:["男性限定","メンズ限定","メンズカット"],level:"caution",title:"男性限定",zh:"這是男性方案。女性旅客不要選；男性旅客可正常使用。"},
+{kw:["女性限定","レディース限定"],level:"caution",title:"女性限定",zh:"這是女性方案。男性旅客不要選；女性旅客可正常使用。"},
+{kw:["新規","初めての方","初回"],level:"caution",title:"新規／初次限定",zh:"「新規」是第一次來這間店的客人，觀光客通常符合——但若同時寫「日本在住限定」就不行。同一間店第二次去就不能再用新規券。"},
+{kw:["再来","リピーター","2回目","3回目"],level:"stop",title:"回訪客限定",zh:"給來過的客人（再来／第 2、3 次）。第一次去的觀光客不符合，不要選。"},
+{kw:["平日限定","平日のみ"],level:"caution",title:"平日限定",zh:"只有平日能用，週末與日本國定假日不行。先確認你的預約日是不是日本假日。"},
+{kw:["土日祝","週末限定"],level:"caution",title:"假日相關限制",zh:"涉及週末／國定假日的條件，常見是假日加價或假日不可用，看清楚是「限定」還是「除く（除外）」。"},
+{kw:["指名限定","指名料"],level:"caution",title:"指名相關",zh:"「指名限定」＝必須指定某位設計師；「指名料」＝指定設計師要另付指名費（常見 ¥500–1,500 級距，以店家標示為準）。"},
+{kw:["ロング料金","ロング","胸下"],level:"caution",title:"長髮加價",zh:"頭髮長過某個長度（常是肩下／胸下）要加價，常見加 ¥1,000–2,000 級距。長髮旅客預算先多抓一點，現場確認。"},
+{kw:["別途","追加料金","＋¥","+¥","要相談"],level:"caution",title:"另有費用／需諮詢",zh:"標價之外還有額外費用，或要現場諮詢才定價。預約前先有心理準備，現場用溝通卡問總價。"},
+{kw:["シャンプー・ブロー込み","シャンプー込み","ブロー込み"],level:"ok",title:"含洗髮／吹整",zh:"價格包含洗髮與吹整，不用另外加錢買洗髮。"},
+{kw:["シャンプーなし","ブローなし","カットなし","カラーのみ","単品"],level:"caution",title:"不含某些項目",zh:"這個方案少了洗髮、吹整或剪髮其中一項。ヘアセット專門店常不含洗髮；想要完整服務，選含洗吹的方案。"},
+{kw:["ブリーチ","ダブルカラー","インナーカラー"],level:"info",title:"含漂髮／特殊染",zh:"方案包含漂髮或特殊染法。漂過或染過黑髮的頭髮，效果可能不如預期，務必用溝通卡先講髮史。"},
+{kw:["縮毛矯正","酸性ストレート","髪質改善"],level:"info",title:"縮毛矯正／髮質改善",zh:"這是拉直或髮質改善類療程，時間長（常 3 小時起）、價格高。行程要留夠時間，也確認自己要的是拉直不是燙捲。"},
+{kw:["トリートメント"],level:"info",title:"含護髮",zh:"方案包含護髮療程。注意是「含在價內」還是「可加購升級」，升級通常另收差價。"},
+{kw:["カウンセリング"],level:"info",title:"含事前諮詢",zh:"包含諮詢環節，對不會日文的人是好事：把溝通卡與照片在這時候一次給設計師看。"},
+{kw:["当日予約","当日OK"],level:"ok",title:"可當天預約",zh:"可以當天預約，行程彈性大。但熱門店當天常沒位，還是建議提前約。"},
+{kw:["前日まで","3日前まで","事前予約"],level:"caution",title:"需提前預約",zh:"要提前幾天預約才能用這張券。看清楚是前一天還是三天前，別拖到最後一刻。"},
+{kw:["キャンセル料","キャンセルポリシー","無断キャンセル"],level:"caution",title:"取消規定",zh:"寫了取消費或無故取消的規定。取消期限各店不同，預約後把期限記進行事曆，不能去就提早線上取消。"},
+{kw:["現金のみ","現金払い"],level:"caution",title:"只收現金",zh:"這間店只收現金。先換好日圓再去，金額抓方案價再多一點（長髮加價等）。"},
+{kw:["クレジットカード","カード可","キャッシュレス"],level:"ok",title:"可刷卡／電子支付",zh:"接受信用卡或電子支付，不用全額帶現金（仍建議備一點現金）。"},
+{kw:["英語対応","中国語対応","外国人","海外","観光"],level:"ok",title:"外國人友善訊號",zh:"店家標示可英語／中文對應，或歡迎海外旅客。這類店通常比較習慣外國客人，溝通壓力小很多。"},
+{kw:["翻訳","通訳"],level:"caution",title:"翻譯相關費用",zh:"提到翻譯／通譯，可能加收翻譯費或要求自備翻譯。預約備註先寫明不會日文，確認是否加價。"},
+{kw:["ショート限定","ショートヘア"],level:"caution",title:"短髮限定／短髮方案",zh:"方案針對短髮。長髮旅客選了可能被加價或拒絕，確認自己的長度符不符合。"},
+{kw:["白髪染め","グレイカラー"],level:"info",title:"蓋白髮方案",zh:"這是白髮染方案。想染時尚色的人不要選錯；需要蓋白髮的人，這類方案通常遮蓋力較好。"},
+{kw:["キッズ","お子様"],level:"info",title:"兒童相關",zh:"兒童方案或可帶小孩的標示。帶小孩同行先確認年齡限制。"}
+];
+var EXAMPLES=[
+"カット＋カラー＋トリートメント ¥8,800\n利用条件：初めての方限定／ロング料金別途／シャンプー・ブロー込み",
+"カット＋ダブルカラー ¥12,000\n利用条件：日本在住の方のみ・翻訳料別途・現金のみ",
+"カット＋パーマ ¥6,600\n利用条件：平日のみ／学生証提示／指名料別途"
+];
+var couponChipsEl=$("#coupon-chips"), manualKw={};
+var CHIP_KWS=["日本在住限定","新規","再来","平日限定","学生限定","指名限定","ロング料金別途","シャンプー・ブロー込み","現金のみ","中国語対応","当日予約OK","ブリーチ込み"];
+CHIP_KWS.forEach(function(kw){
+var b=document.createElement("button"); b.type="button"; b.className="chip"; b.textContent=kw; b.setAttribute("aria-pressed","false");
+b.addEventListener("click",function(){
+if(manualKw[kw]){delete manualKw[kw];b.setAttribute("aria-pressed","false");}
+else{manualKw[kw]=true;b.setAttribute("aria-pressed","true");}
+checkCoupon();
+});
+couponChipsEl.appendChild(b);
+});
+document.querySelectorAll("[data-example]").forEach(function(b){
+b.addEventListener("click",function(){
+$("#coupon-input").value=EXAMPLES[+b.dataset.example]; checkCoupon();
+});
+});
+$("#coupon-input").addEventListener("input",checkCoupon);
+function checkCoupon(){
+var text=$("#coupon-input").value+" "+Object.keys(manualKw).join(" ");
+var box=$("#coupon-result");
+if(!text.trim()){box.innerHTML="";return;}
+var hits=[];
+RULES.forEach(function(r){
+var found=r.kw.filter(function(k){return text.indexOf(k)>=0});
+if(found.length)hits.push({rule:r,found:found});
+});
+var price=text.match(/[¥￥][\d,]+/g), mins=text.match(/\d+\s*分/g);
+var hasStop=hits.some(function(h){return h.rule.level==="stop"});
+var hasCaution=hits.some(function(h){return h.rule.level==="caution"});
+var v,cls;
+if(hasStop){cls="stop";v="<h3>✕ 先不要選這張</h3><p>抓到觀光客不符合資格的條件（紅燈）。換一張沒有這些字樣的券，或改用中文平台預約，免得到店被拒用或加價。</p>";}
+else if(hasCaution){cls="caution";v="<h3>△ 可以選，但先確認黃燈項目</h3><p>沒有抓到資格地雷，但有加價、限定時段或付款等注意事項。逐條看完再預約。</p>";}
+else if(hits.length){cls="ok";v="<h3>○ 沒抓到地雷</h3><p>抓到的都是中性或友善條件。預約前再看一次「利用条件」原文。</p>";}
+else{cls="caution";v="<h3>？ 沒抓到任何關鍵字</h3><p>可能是貼的文字太少（只貼了方案名稱），請把「利用条件」整段一起貼進來再檢查一次。</p>";}
+var extra="";
+if(price)extra+="偵測到價格："+price.join("、")+"。";
+if(mins)extra+="偵測到所需時間："+mins.join("、")+"，行程請多留緩衝。";
+var html='<div class="verdict '+cls+'">'+v+(extra?'<p style="margin-top:8px">'+extra+"</p>":"")+"</div>";
+hits.forEach(function(h){
+html+='<div class="rule"><span class="dot '+h.rule.level+'"></span><div><b>'+h.rule.title+
+' <span class="kw">'+h.found.join("／")+"</span></b><p>"+h.rule.zh+"</p></div></div>";
+});
+box.innerHTML=html;
+}
+
+/* ================= 片假名轉換 ================= */
+var ROMA={"a":"ア","i":"イ","u":"ウ","e":"エ","o":"オ",
+"ka":"カ","ki":"キ","ku":"ク","ke":"ケ","ko":"コ","sa":"サ","shi":"シ","su":"ス","se":"セ","so":"ソ",
+"ta":"タ","chi":"チ","tsu":"ツ","te":"テ","to":"ト","na":"ナ","ni":"ニ","nu":"ヌ","ne":"ネ","no":"ノ",
+"ha":"ハ","hi":"ヒ","fu":"フ","he":"ヘ","ho":"ホ","ma":"マ","mi":"ミ","mu":"ム","me":"メ","mo":"モ",
+"ya":"ヤ","yu":"ユ","yo":"ヨ","ra":"ラ","ri":"リ","ru":"ル","re":"レ","ro":"ロ","wa":"ワ","wo":"ヲ",
+"ga":"ガ","gi":"ギ","gu":"グ","ge":"ゲ","go":"ゴ","za":"ザ","ji":"ジ","zu":"ズ","ze":"ゼ","zo":"ゾ",
+"da":"ダ","de":"デ","do":"ド","ba":"バ","bi":"ビ","bu":"ブ","be":"ベ","bo":"ボ","pa":"パ","pi":"ピ","pu":"プ","pe":"ペ","po":"ポ",
+"kya":"キャ","kyu":"キュ","kyo":"キョ","sha":"シャ","shu":"シュ","sho":"ショ","cha":"チャ","chu":"チュ","cho":"チョ",
+"nya":"ニャ","nyu":"ニュ","nyo":"ニョ","hya":"ヒャ","hyu":"ヒュ","hyo":"ヒョ","mya":"ミャ","myu":"ミュ","myo":"ミョ",
+"rya":"リャ","ryu":"リュ","ryo":"リョ","gya":"ギャ","gyu":"ギュ","gyo":"ギョ","ja":"ジャ","ju":"ジュ","jo":"ジョ",
+"bya":"ビャ","byu":"ビュ","byo":"ビョ","pya":"ピャ","pyu":"ピュ","pyo":"ピョ",
+"si":"シ","ti":"チ","tu":"ツ","hu":"フ","zi":"ジ","di":"ヂ","du":"ヅ","fa":"ファ","fi":"フィ","fe":"フェ","fo":"フォ",
+"va":"ヴァ","vi":"ヴィ","vu":"ヴ","ve":"ヴェ","vo":"ヴォ","wi":"ウィ","we":"ウェ","xa":"ァ","xi":"ィ","xu":"ゥ","xe":"ェ","xo":"ォ",
+"che":"チェ","she":"シェ","je":"ジェ","tsa":"ツァ","tsi":"ツィ","tse":"ツェ","tso":"ツォ","sya":"シャ","syu":"シュ","syo":"ショ",
+"tya":"チャ","tyu":"チュ","tyo":"チョ","cya":"チャ","cyu":"チュ","cyo":"チョ","la":"ラ","li":"リ","lu":"ル","le":"レ","lo":"ロ",
+"ca":"カ","ci":"シ","cu":"ク","ce":"セ","co":"コ","qa":"カ","qi":"キ","qu":"ク","qe":"ケ","qo":"コ","ien":"イエン","iao":"イアオ"};
+function romaWord(w){
+w=w.toLowerCase().replace(/[^a-z]/g,"");
+/* 台灣護照常見拼法先正規化 */
+w=w.replace(/hsiao/g,"shao").replace(/hs/g,"sh").replace(/tz/g,"ts").replace(/sz/g,"s")
+.replace(/chih/g,"chi").replace(/chih/g,"chi").replace(/ih$/,"i").replace(/yih/g,"i")
+.replace(/uei/g,"ue").replace(/ei/g,"e").replace(/ou/g,"o").replace(/ang/g,"an")
+.replace(/eng/g,"en").replace(/ing/g,"in").replace(/ong/g,"on").replace(/ung/g,"un")
+.replace(/ian/g,"ien").replace(/iao/g,"iao");
+var out="",i=0;
+while(i<w.length){
+if(w[i]==="n"&&(i===w.length-1||"bcdfghjklmpqrstvwxyz".indexOf(w[i+1])>=0)){out+="ン";i++;continue;}
+if(i+1<w.length&&w[i]===w[i+1]&&"bcdfghjkpqstz".indexOf(w[i])>=0){out+="ッ";i++;continue;}
+var matched=false;
+for(var len=3;len>=1;len--){
+var s=w.substr(i,len);
+if(ROMA[s]){out+=ROMA[s];i+=len;matched=true;break;}
+}
+if(!matched){ /* 孤立子音：補 u 音近似 */
+var c=w[i];
+if(ROMA[c+"u"])out+=ROMA[c+"u"]; else if(c==="n")out+="ン"; else if(c==="m")out+="ム";
+i++;
+}
+}
+return out;
+}
+function enToKana(s){
+return s.trim().split(/[\s\-]+/).filter(Boolean).map(romaWord).join(" ");
+}
+
+/* ================= 註冊包 ================= */
+var PHONE_HINTS={
+jp:"有日本門號最順：直接填那支號碼，店家要聯絡也找得到你。",
+tw:"有教學稱台灣門號可填、也有人卡關，說法不一致。先試填台灣門號（含國碼格式以畫面要求為準）；被擋下再考慮其他方式，並在備註寫明聯絡方式。",
+hotel:"填飯店電話有人成功，但無故取消會害帳號被停用、也連累飯店。填了就務必準時、不能去提早取消。"
+};
+function renderPack(){
+var en=$("#name-en").value.trim(), birth=$("#birth").value;
+var enK=en?enToKana(en):"";
+var birthJp="";
+if(birth){var p=birth.split("-");birthJp=p[0]+"年"+(+p[1])+"月"+(+p[2])+"日";}
+var rows=[
+["フリガナ（片假名）","護照英文名轉換，註冊必填",enK],
+["お名前（姓名）","護照英文名（大寫）",en.toUpperCase()],
+["生年月日（生日）","年／月／日",birthJp]
+];
+$("#pack").innerHTML=rows.map(function(r,i){
+return '<div class="pack-row"><div class="k">'+r[0]+"<small>"+r[1]+'</small></div><output id="pack-'+i+'">'+
+r[2]+'</output><button class="copy-mini" type="button" data-copy="'+i+'">複製</button></div>';
+}).join("");
+document.querySelectorAll("[data-copy]").forEach(function(b){
+b.addEventListener("click",function(){
+var v=$("#pack-"+b.dataset.copy).textContent;
+if(v)copyText(v,null);
+b.textContent="已複製"; setTimeout(function(){b.textContent="複製"},1600);
+});
+});
+}
+["name-en","birth"].forEach(function(id){$("#"+id).addEventListener("input",renderPack)});
+$("#phone-note").addEventListener("change",function(){
+$("#phone-hint").textContent=PHONE_HINTS[this.value]||"電話欄位是觀光客最常卡住的地方，選你的情況看建議。";
+});
+renderPack();
+
+/* ================= 備註模板 ================= */
+var NOTE_GROUPS=[
+{title:"語言與溝通",items:[
+["台湾から来た観光客です。日本語が話せません。","我是台灣旅客，不會日文",true],
+["簡単な日本語なら話せます。ゆっくり話していただけると助かります。","簡單日文可以，請慢慢說",false],
+["英語なら少し話せます。","英文可以一點",false],
+["翻訳アプリを使ってコミュニケーションできると助かります。","希望用翻譯軟體溝通",true],
+["希望の髪型の写真を持って行きます。","會帶參考照片",true],
+["日本の美容室は初めてです。よろしくお願いいたします。","第一次去日本沙龍",false]]},
+{title:"聯絡與到店",items:[
+["日本の電話番号がありません。連絡はメールでお願いいたします。","沒有日本電話，請用 Email 聯絡",false],
+["電話番号は宿泊先ホテルの番号です。","電話填的是飯店電話",false],
+["遅れる場合は連絡します。","遲到會聯絡",false],
+["友達と一緒に行きます。","會帶朋友同行",false],
+["大きな荷物があります。置く場所はありますか。","有大行李，想寄放",false]]},
+{title:"髮況與需求",items:[
+["ブリーチ履歴があります。","有漂髮史",false],
+["頭皮が敏感です。","頭皮敏感",false],
+["カラー剤でかぶれたことがあります。","曾對染劑過敏",false],
+["予算は1万円以内でお願いします。","預算 1 萬日圓內",false],
+["時間に限りがあるため、2時間以内で終わると助かります。","希望 2 小時內完成",false],
+["始める前に合計金額を確認したいです。","想先確認總價",false],
+["追加メニューや商品の購入は考えていません。","不想加購／被推銷",false],
+["静かに過ごしたいです。","想安靜休息",false]]},
+{title:"付款",items:[
+["クレジットカードは使えますか。","確認可否刷卡",false],
+["現金で支払います。","會付現金",false]]}
+];
+var NOTES=[];NOTE_GROUPS.forEach(function(g){g.items.forEach(function(n){NOTES.push(n)})});
+var noteState=NOTES.map(function(n){return n[2]});
+var noteChipEls=[];
+/* 互斥選項：不會日文 vs 簡單日文可以；刷卡確認 vs 付現金 */
+var NOTE_EXCLUSIVE=[[0,1],[19,20]];
+var noteChips=$("#note-chips"), noteIdx=0;
+NOTE_GROUPS.forEach(function(g){
+var h=document.createElement("div");h.className="note-cat";h.textContent=g.title;noteChips.appendChild(h);
+var wrap=document.createElement("div");wrap.className="chips";noteChips.appendChild(wrap);
+g.items.forEach(function(n){
+var i=noteIdx++;
+var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=n[1];
+b.setAttribute("aria-pressed",noteState[i]?"true":"false");
+noteChipEls[i]=b;
+b.addEventListener("click",function(){
+noteState[i]=!noteState[i];
+if(noteState[i])NOTE_EXCLUSIVE.forEach(function(pair){
+if(pair.indexOf(i)>=0)pair.forEach(function(j){
+if(j!==i){noteState[j]=false;noteChipEls[j].setAttribute("aria-pressed","false");}
+});
+});
+b.setAttribute("aria-pressed",noteState[i]?"true":"false");
+renderNote();
+});
+wrap.appendChild(b);
+});
+});
+function renderNote(){
+var picked=NOTES.filter(function(_,i){return noteState[i]});
+var text=picked.map(function(n){return n[0]}).join("\n");
+$("#note-out").value=text;
+$("#note-count").textContent="（已選 "+picked.length+" 項・共 "+text.replace(/\n/g,"").length+" 字）";
+}
+renderNote();
+$("#copy-note").addEventListener("click",function(){copyText($("#note-out").value,$("#note-copied"))});
+</script>
+</body>
+</html>
