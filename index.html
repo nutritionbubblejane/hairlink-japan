@@ -6,14 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>HairLink Japan｜不會日文也能在日本做頭髮</title>
-<meta name="description" content="給台灣旅客的日本美髮小工具：日文溝通卡（含護髮）、HOT PEPPER 方案對照與優惠券檢查、預約教學與註冊資料準備。">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="HairLink Japan｜不會日文也能在日本做頭髮">
-<meta property="og:description" content="給台灣旅客的日本美髮小工具：日文溝通卡、HOT PEPPER 優惠券檢查、預約教學。試用版，歡迎回報卡住的地方。">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="HairLink Japan｜不會日文也能在日本做頭髮">
-<meta name="twitter:description" content="給台灣旅客的日本美髮小工具：日文溝通卡、HOT PEPPER 優惠券檢查、預約教學。">
+<meta name="description" content="給台灣旅客的日本美髮小工具：日文溝通卡（含護髮）、HOT PEPPER 方案對照、預約教學與註冊資料準備。">
 <style>
 :root{
 --bg:#fdf7f7; --surface:#ffffff; --surface2:#fff1f2; --ink:#241a1e; --muted:#75636b;
@@ -107,20 +100,6 @@ textarea{resize:vertical;line-height:1.6}
 .save-status{margin:14px 0 0;padding:11px 14px;border-radius:12px;background:var(--surface2);
 color:var(--ink)!important;font-weight:700}
 .save-sheet img.highlight{outline:3px solid var(--accent);outline-offset:2px}
-/* 優惠券 */
-.verdict{border-radius:16px;padding:18px;margin:16px 0;border:2px solid var(--line)}
-.verdict h3{margin:0 0 4px;font-size:1.25rem}
-.verdict p{margin:0;color:var(--muted)}
-.verdict.ok{border-color:var(--green)}.verdict.ok h3{color:var(--green)}
-.verdict.caution{border-color:var(--amber)}.verdict.caution h3{color:var(--amber)}
-.verdict.stop{border-color:var(--red)}.verdict.stop h3{color:var(--red)}
-.rule{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
-.rule:last-child{border-bottom:0}
-.dot{flex:0 0 auto;width:14px;height:14px;border-radius:50%;margin-top:7px}
-.dot.ok{background:var(--green)}.dot.caution{background:var(--amber)}.dot.stop{background:var(--red)}.dot.info{background:var(--teal)}
-.rule .kw{background:var(--surface2);border-radius:6px;padding:1px 7px;font-size:.92em}
-.rule p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
-.examples{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
 /* 教學步驟 */
 ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
 ol.steps>li{counter-increment:s;display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -174,17 +153,16 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 <a class="brand" href="#top">HairLink</a>
 <a href="#card">溝通卡</a>
 <a href="#match">方案對照</a>
-<a href="#coupon">優惠券</a>
 <a href="#tutorial">預約教學</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
 <h1>不會日文，<br>也能在日本<span class="jp">安心做頭髮</span>。</h1>
-<p class="lead">勾選你想做的項目（剪、染、燙、護髮都可以），馬上產生日文溝通卡，還會幫你拼好在 HOT PEPPER 上要找的方案名稱。預約前檢查優惠券、到店出示溝通卡，就這麼簡單。</p>
+<p class="lead">勾選你想做的項目（剪、染、燙、護髮都可以），馬上產生日文溝通卡，還會幫你拼好在 HOT PEPPER 上要找的方案名稱。照著方案對照表預約、到店出示溝通卡，就這麼簡單。</p>
 <div class="hero-cta">
 <a class="btn primary" href="#card">做我的溝通卡</a>
 <a class="btn" href="#match">看方案對照表</a>
-<a class="btn" href="#coupon">檢查優惠券</a>
+<a class="btn" href="#tutorial">看預約教學</a>
 </div>
 <div class="pain">
 <div><b>1．先勾選</b><span>在溝通卡勾剪、染、燙、護髮與髮況，馬上產生日文。</span></div>
@@ -261,34 +239,11 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 <tr><td data-l="你想做的"><b>造型（綁髮）</b></td><td data-l="HOT PEPPER 上寫">ヘアセット</td><td data-l="注意">造型專門店常不含洗髮，想洗＋吹＋綁找一般沙龍。</td></tr>
 <tr><td data-l="你想做的"><b>指定設計師</b></td><td data-l="HOT PEPPER 上寫">指名料</td><td data-l="注意">指定設計師的費用；券寫「指名限定」就一定要選那位。</td></tr>
 <tr><td data-l="你想做的"><b>長髮加價</b></td><td data-l="HOT PEPPER 上寫">ロング料金</td><td data-l="注意">頭髮長過肩下／胸下常要加價，預算多抓一點。</td></tr>
+<tr><td data-l="你想做的"><b>接髮</b></td><td data-l="HOT PEPPER 上寫">エクステ（貼片式：シールエクステ）</td><td data-l="注意">常以「枚」計價，1枚的價格不是總價；洗髮、染髮、拆髮是否包含要看清楚。</td></tr>
+<tr><td data-l="你想做的"><b>挑染／內層染／耳圈染</b></td><td data-l="HOT PEPPER 上寫">ハイライト／インナーカラー／イヤリングカラー</td><td data-l="注意">也可能用接髮做局部設計（エクステでデザイン），依枚數、顏色、長度計價。</td></tr>
 </tbody>
 </table>
 <p class="hint" style="margin-bottom:0">例：想剪＋染＋護，就找「カット＋カラー＋トリートメント」的券；想燙＋護，就找「パーマ＋トリートメント」。找不到完全一樣的組合也沒關係，選最接近的，差的項目現場再加購，先用溝通卡確認總價。</p>
-</div>
-</section>
-
-<!-- ============ 優惠券檢查器 ============ -->
-<section id="coupon">
-<div class="sec-head">
-
-<h2>HOT PEPPER 優惠券檢查器</h2>
-<p>選好券先別急著預約：把券的日文（方案名稱＋利用条件）貼進來，這裡會逐條翻成中文，告訴你觀光客能不能用、有沒有加價陷阱。</p>
-</div>
-<div class="panel">
-<label class="f" for="coupon-input">貼上優惠券日文（方案名稱＋利用条件一起貼最準）</label>
-<textarea id="coupon-input" rows="4" placeholder="例：カット＋カラー＋トリートメント ¥8,800／日本在住の方限定・ロング料金別途"></textarea>
-<div class="examples">
-<span class="hint" style="align-self:center">沒券可貼？試範例：</span>
-<button class="tool-btn" type="button" data-example="0">範例一：新規染剪護</button>
-<button class="tool-btn" type="button" data-example="1">範例二：藏地雷的券</button>
-<button class="tool-btn" type="button" data-example="2">範例三：平日學生券</button>
-</div>
-<div class="group">
-<h3>或直接點你看到的字 <small>（可複選）</small></h3>
-<div class="chips" id="coupon-chips"></div>
-</div>
-<div id="coupon-result" aria-live="polite"></div>
-<p class="hint">最後是否接受以店家為準。不確定時，換一張沒有限制字樣的券最保險。</p>
 </div>
 </section>
 
@@ -352,13 +307,13 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 <h3 style="margin-top:0">HOT PEPPER 預約步驟</h3>
 <ol class="steps">
 <li><div><h3>用電腦＋Chrome 網頁翻譯，不要用 App</h3>
-<p>用電腦開 Chrome 的網頁翻譯操作最順，App 是日文介面、文字也不能複製翻譯。看不懂的方案文字，複製到上面的優惠券檢查器。</p></div></li>
+<p>用電腦開 Chrome 的網頁翻譯操作最順，App 是日文介面、文字也不能複製翻譯。看不懂的方案文字，就用 Chrome 翻譯整頁，或複製文字到翻譯軟體逐段看。</p></div></li>
 <li><div><h3>註冊 Recruit ID</h3>
 <p>用 Email 註冊，<span class="kbd">お名前</span>填護照英文名、<span class="kbd">フリガナ</span>填上方產生的片假名，再填生日與電話。</p></div></li>
 <li><div><h3>搜尋店家：地區／車站＋關鍵字</h3>
 <p>先選地區或最近車站。想找能溝通的店，可搜關鍵字<span class="kbd">中国語対応</span>或<span class="kbd">英語対応</span>。挑店可先看評分與評價數，再看設計師作品照是不是你喜歡的風格。</p></div></li>
-<li><div><h3>選優惠券（方案）——先檢查再選</h3>
-<p>點進<span class="kbd">クーポン</span>，用溝通卡下方的方案名稱對照找券，再把<span class="kbd">利用条件</span>貼到優惠券檢查器。特別注意是否含洗髮／吹整／護髮，以及長髮加價（ロング料金）、指名費（指名料）。</p></div></li>
+<li><div><h3>選優惠券（方案）——先看清條件再選</h3>
+<p>點進<span class="kbd">クーポン</span>，用溝通卡下方的方案名稱對照找券，再用翻譯仔細看<span class="kbd">利用条件</span>。特別注意有沒有「日本在住限定」「学生限定」這類資格限制，是否含洗髮／吹整／護髮，以及長髮加價（ロング料金）、指名費（指名料）；看不懂或不確定就換一張沒有限制字樣的券。</p></div></li>
 <li><div><h3>選設計師與時段</h3>
 <p>指定設計師可能另收指名料，方案有寫「指名限定」就一定要選那位。時段選好後，行程前後預留緩衝——染剪護常要 2–3 小時，不要排在趕飛機或訂好餐廳之前。</p></div></li>
 <li><div><h3>填備註，送出預約</h3>
@@ -724,87 +679,6 @@ formEl.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-presse
 customNote="";cin.value="";
 renderCard();
 });
-
-/* ================= 優惠券檢查器 ================= */
-var RULES=[
-{kw:["日本在住","在住の方","在住者"],level:"stop",title:"日本在住限定",zh:"只給住在日本的人。觀光客不符合資格，到店可能被拒用，或被加收費用。不要選這張，換一張沒有這行字的券。"},
-{kw:["学生限定","学割","学生証"],level:"stop",title:"學生限定",zh:"需要出示日本學生證，台灣學生證通常不算。觀光客不要選。"},
-{kw:["U24","24歳以下","25歳以下","29歳以下"],level:"caution",title:"年齡限定",zh:"有年齡上限，店家可能核對證件。年齡符合、護照能證明再選，不符合就換券。"},
-{kw:["男性限定","メンズ限定","メンズカット"],level:"caution",title:"男性限定",zh:"這是男性方案。女性旅客不要選；男性旅客可正常使用。"},
-{kw:["女性限定","レディース限定"],level:"caution",title:"女性限定",zh:"這是女性方案。男性旅客不要選；女性旅客可正常使用。"},
-{kw:["新規","初めての方","初回"],level:"caution",title:"新規／初次限定",zh:"「新規」是第一次來這間店的客人，觀光客通常符合——但若同時寫「日本在住限定」就不行。同一間店第二次去就不能再用新規券。"},
-{kw:["再来","リピーター","2回目","3回目"],level:"stop",title:"回訪客限定",zh:"給來過的客人（再来／第 2、3 次）。第一次去的觀光客不符合，不要選。"},
-{kw:["平日限定","平日のみ"],level:"caution",title:"平日限定",zh:"只有平日能用，週末與日本國定假日不行。先確認你的預約日是不是日本假日。"},
-{kw:["土日祝","週末限定"],level:"caution",title:"假日相關限制",zh:"涉及週末／國定假日的條件，常見是假日加價或假日不可用，看清楚是「限定」還是「除く（除外）」。"},
-{kw:["指名限定","指名料"],level:"caution",title:"指名相關",zh:"「指名限定」＝必須指定某位設計師；「指名料」＝指定設計師要另付指名費（常見 ¥500–1,500 級距，以店家標示為準）。"},
-{kw:["ロング料金","ロング","胸下"],level:"caution",title:"長髮加價",zh:"頭髮長過某個長度（常是肩下／胸下）要加價，常見加 ¥1,000–2,000 級距。長髮旅客預算先多抓一點，現場確認。"},
-{kw:["別途","追加料金","＋¥","+¥","要相談"],level:"caution",title:"另有費用／需諮詢",zh:"標價之外還有額外費用，或要現場諮詢才定價。預約前先有心理準備，現場用溝通卡問總價。"},
-{kw:["シャンプー・ブロー込み","シャンプー込み","ブロー込み"],level:"ok",title:"含洗髮／吹整",zh:"價格包含洗髮與吹整，不用另外加錢買洗髮。"},
-{kw:["シャンプーなし","ブローなし","カットなし","カラーのみ","単品"],level:"caution",title:"不含某些項目",zh:"這個方案少了洗髮、吹整或剪髮其中一項。ヘアセット專門店常不含洗髮；想要完整服務，選含洗吹的方案。"},
-{kw:["ブリーチ","ダブルカラー","インナーカラー"],level:"info",title:"含漂髮／特殊染",zh:"方案包含漂髮或特殊染法。漂過或染過黑髮的頭髮，效果可能不如預期，務必用溝通卡先講髮史。"},
-{kw:["縮毛矯正","酸性ストレート","髪質改善"],level:"info",title:"縮毛矯正／髮質改善",zh:"這是拉直或髮質改善類療程，時間長（常 3 小時起）、價格高。行程要留夠時間，也確認自己要的是拉直不是燙捲。"},
-{kw:["トリートメント"],level:"info",title:"含護髮",zh:"方案包含護髮療程。注意是「含在價內」還是「可加購升級」，升級通常另收差價。"},
-{kw:["カウンセリング"],level:"info",title:"含事前諮詢",zh:"包含諮詢環節，對不會日文的人是好事：把溝通卡與照片在這時候一次給設計師看。"},
-{kw:["当日予約","当日OK"],level:"ok",title:"可當天預約",zh:"可以當天預約，行程彈性大。但熱門店當天常沒位，還是建議提前約。"},
-{kw:["前日まで","3日前まで","事前予約"],level:"caution",title:"需提前預約",zh:"要提前幾天預約才能用這張券。看清楚是前一天還是三天前，別拖到最後一刻。"},
-{kw:["キャンセル料","キャンセルポリシー","無断キャンセル"],level:"caution",title:"取消規定",zh:"寫了取消費或無故取消的規定。取消期限各店不同，預約後把期限記進行事曆，不能去就提早線上取消。"},
-{kw:["現金のみ","現金払い"],level:"caution",title:"只收現金",zh:"這間店只收現金。先換好日圓再去，金額抓方案價再多一點（長髮加價等）。"},
-{kw:["クレジットカード","カード可","キャッシュレス"],level:"ok",title:"可刷卡／電子支付",zh:"接受信用卡或電子支付，不用全額帶現金（仍建議備一點現金）。"},
-{kw:["英語対応","中国語対応","外国人","海外","観光"],level:"ok",title:"外國人友善訊號",zh:"店家標示可英語／中文對應，或歡迎海外旅客。這類店通常比較習慣外國客人，溝通壓力小很多。"},
-{kw:["翻訳","通訳"],level:"caution",title:"翻譯相關費用",zh:"提到翻譯／通譯，可能加收翻譯費或要求自備翻譯。預約備註先寫明不會日文，確認是否加價。"},
-{kw:["ショート限定","ショートヘア"],level:"caution",title:"短髮限定／短髮方案",zh:"方案針對短髮。長髮旅客選了可能被加價或拒絕，確認自己的長度符不符合。"},
-{kw:["白髪染め","グレイカラー"],level:"info",title:"蓋白髮方案",zh:"這是白髮染方案。想染時尚色的人不要選錯；需要蓋白髮的人，這類方案通常遮蓋力較好。"},
-{kw:["キッズ","お子様"],level:"info",title:"兒童相關",zh:"兒童方案或可帶小孩的標示。帶小孩同行先確認年齡限制。"}
-];
-var EXAMPLES=[
-"カット＋カラー＋トリートメント ¥8,800\n利用条件：初めての方限定／ロング料金別途／シャンプー・ブロー込み",
-"カット＋ダブルカラー ¥12,000\n利用条件：日本在住の方のみ・翻訳料別途・現金のみ",
-"カット＋パーマ ¥6,600\n利用条件：平日のみ／学生証提示／指名料別途"
-];
-var couponChipsEl=$("#coupon-chips"), manualKw={};
-var CHIP_KWS=["日本在住限定","新規","再来","平日限定","学生限定","指名限定","ロング料金別途","シャンプー・ブロー込み","現金のみ","中国語対応","当日予約OK","ブリーチ込み"];
-CHIP_KWS.forEach(function(kw){
-var b=document.createElement("button"); b.type="button"; b.className="chip"; b.textContent=kw; b.setAttribute("aria-pressed","false");
-b.addEventListener("click",function(){
-if(manualKw[kw]){delete manualKw[kw];b.setAttribute("aria-pressed","false");}
-else{manualKw[kw]=true;b.setAttribute("aria-pressed","true");}
-checkCoupon();
-});
-couponChipsEl.appendChild(b);
-});
-document.querySelectorAll("[data-example]").forEach(function(b){
-b.addEventListener("click",function(){
-$("#coupon-input").value=EXAMPLES[+b.dataset.example]; checkCoupon();
-});
-});
-$("#coupon-input").addEventListener("input",checkCoupon);
-function checkCoupon(){
-var text=$("#coupon-input").value+" "+Object.keys(manualKw).join(" ");
-var box=$("#coupon-result");
-if(!text.trim()){box.innerHTML="";return;}
-var hits=[];
-RULES.forEach(function(r){
-var found=r.kw.filter(function(k){return text.indexOf(k)>=0});
-if(found.length)hits.push({rule:r,found:found});
-});
-var price=text.match(/[¥￥][\d,]+/g), mins=text.match(/\d+\s*分/g);
-var hasStop=hits.some(function(h){return h.rule.level==="stop"});
-var hasCaution=hits.some(function(h){return h.rule.level==="caution"});
-var v,cls;
-if(hasStop){cls="stop";v="<h3>✕ 先不要選這張</h3><p>抓到觀光客不符合資格的條件（紅燈）。換一張沒有這些字樣的券，或改用中文平台預約，免得到店被拒用或加價。</p>";}
-else if(hasCaution){cls="caution";v="<h3>△ 可以選，但先確認黃燈項目</h3><p>沒有抓到資格地雷，但有加價、限定時段或付款等注意事項。逐條看完再預約。</p>";}
-else if(hits.length){cls="ok";v="<h3>○ 沒抓到地雷</h3><p>抓到的都是中性或友善條件。預約前再看一次「利用条件」原文。</p>";}
-else{cls="caution";v="<h3>？ 沒抓到任何關鍵字</h3><p>可能是貼的文字太少（只貼了方案名稱），請把「利用条件」整段一起貼進來再檢查一次。</p>";}
-var extra="";
-if(price)extra+="偵測到價格："+price.join("、")+"。";
-if(mins)extra+="偵測到所需時間："+mins.join("、")+"，行程請多留緩衝。";
-var html='<div class="verdict '+cls+'">'+v+(extra?'<p style="margin-top:8px">'+extra+"</p>":"")+"</div>";
-hits.forEach(function(h){
-html+='<div class="rule"><span class="dot '+h.rule.level+'"></span><div><b>'+h.rule.title+
-' <span class="kw">'+h.found.join("／")+"</span></b><p>"+h.rule.zh+"</p></div></div>";
-});
-box.innerHTML=html;
-}
 
 /* ================= 片假名轉換 ================= */
 var ROMA={"a":"ア","i":"イ","u":"ウ","e":"エ","o":"オ",
