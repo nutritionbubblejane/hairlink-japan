@@ -229,7 +229,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 <thead><tr><th>你想做的</th><th>HOT PEPPER 上寫</th><th>找券時注意</th></tr></thead>
 <tbody>
 <tr><td data-l="你想做的"><b>剪髮</b></td><td data-l="HOT PEPPER 上寫">カット</td><td data-l="注意">只修瀏海是「前髪カット」，通常另外計價。</td></tr>
-<tr><td data-l="你想做的"><b>染髮</b></td><td data-l="HOT PEPPER 上寫">カラー</td><td data-l="注意">漂髮是「ブリーチ」；「ダブルカラー」是雙重染髮，通常涉及漂髮，但仍要看方案內容是否包含漂髮；蓋白髮是「白髪染め」。</td></tr>
+<tr><td data-l="你想做的"><b>染髮</b></td><td data-l="HOT PEPPER 上寫">カラー</td><td data-l="注意">漂髮是「ブリーチ」。想漂染（先漂再染，例如粉紅色等淺色）可搜「ブリーチカラー」或「ダブルカラー」；「ダブルカラー」是雙重染髮，通常涉及漂髮，但仍要看方案內容是否包含漂髮、包含幾次、是否另加價。蓋白髮是「白髪染め」。</td></tr>
 <tr><td data-l="你想做的"><b>燙髮</b></td><td data-l="HOT PEPPER 上寫">パーマ</td><td data-l="注意">日本優惠券通常直接寫「パーマ」，不一定會特別標示冷燙；實際燙髮方式依店家方案及使用技術而異，不確定就預約前先確認。</td></tr>
 <tr><td data-l="你想做的"><b>數位燙／熱塑燙</b></td><td data-l="HOT PEPPER 上寫">デジタルパーマ</td><td data-l="注意">也可能寫「デジパ」。捲度靠現場溝通，帶照片最準。</td></tr>
 <tr><td data-l="你想做的"><b>縮毛矯正（日式拉直）</b></td><td data-l="HOT PEPPER 上寫">縮毛矯正</td><td data-l="注意">時間長、價格高，行程至少留 3 小時。</td></tr>
@@ -347,6 +347,7 @@ try{document.execCommand("copy")}catch(e){} ta.remove(); done();}
 var CARD_GROUPS=[
 {id:"service",title:"想做的項目",mode:"multi",opts:[
 ["カットをお願いします。","剪髮"],["カラーをお願いします。","染髮"],
+["ブリーチカラーをお願いします。","漂染（先漂再染）"],
 ["パーマをお願いします。","燙髮"],["トリートメントをお願いします。","護髮"],
 ["ヘッドスパをお願いします。","頭皮 SPA"],
 ["ヘアセットをお願いします。","造型（綁髮）"],["シャンプーとブローのみお願いします。","只洗＋吹整"]]},
@@ -373,12 +374,13 @@ var CARD_GROUPS=[
 ["まとまりやすくしてください。","好整理、不亂翹"],["小顔に見えるようにしてください。","顯臉小"],
 ["写真のような髪型にしたいです。","想做成照片那樣"],["おすすめにお任せします。","交給設計師推薦"]]},
 {id:"color",title:"染髮顏色",mode:"multi",
-note:"<b>顏色用「深淺＋色系」溝通最準</b>，實際效果看你現在的底色與有沒有漂過。帶一張想要的髮色照片一起給設計師看。",
+note:"<b>顏色用「深淺＋色系」溝通最準</b>，實際效果看你現在的底色與有沒有漂過。粉紅色等淺色、鮮豔色通常需要先漂髮，請同時在上方「想做的項目」選「漂染（先漂再染）」；要漂幾次、能不能染出想要的顏色，依目前髮況與店家方案確認。帶一張想要的髮色照片一起給設計師看。",
 opts:[
 ["黒に近い暗めのブラウンにしたいです。","黑茶色"],
 ["暗めのブラウンにしたいです。","深棕色"],["明るめのブラウンにしたいです。","淺棕色"],
 ["アッシュ系にしたいです。","霧感灰棕"],["ベージュ系にしたいです。","奶茶米色系"],
-["ピンクブラウンにしたいです。","粉棕色"],["今より少し明るくしたいです。","比現在亮一點"],
+["ピンクブラウンにしたいです。","粉棕色"],["ピンク色にしたいです。","粉紅色"],
+["今より少し明るくしたいです。","比現在亮一點"],
 ["今より少し暗くしたいです。","比現在暗一點"],["白髪を染めたいです。","想蓋白髮"],
 ["ブリーチはしたくありません。","不想漂髮"],["色落ちしても汚くならない色がいいです。","退色後也不要看起來髒髒的"]]},
 {id:"permMethod",title:"燙髮方式",small:"日本菜單就是這樣分",mode:"single",
@@ -456,6 +458,19 @@ cardState.treatment=[NO_TREAT];
 if(g.id==="treatment"&&ja!==NO_TREAT&&cardState.treatment.indexOf(NO_TREAT)>=0){
 cardState.treatment=cardState.treatment.filter(function(t){return t!==NO_TREAT});
 }
+/* 「漂染」與「不想漂髮」互斥，避免卡上自相矛盾 */
+var BLEACH_COLOR="ブリーチカラーをお願いします。";
+var NO_BLEACH="ブリーチはしたくありません。";
+if(g.id==="service"&&ja===BLEACH_COLOR&&cardState.service.indexOf(BLEACH_COLOR)>=0&&
+cardState.color.indexOf(NO_BLEACH)>=0){
+cardState.color=cardState.color.filter(function(t){return t!==NO_BLEACH});
+refreshGroup(groupById("color"));
+}
+if(g.id==="color"&&ja===NO_BLEACH&&cardState.color.indexOf(NO_BLEACH)>=0&&
+cardState.service.indexOf(BLEACH_COLOR)>=0){
+cardState.service=cardState.service.filter(function(t){return t!==BLEACH_COLOR});
+refreshGroup(groupById("service"));
+}
 refreshGroup(g);
 renderCard();
 }
@@ -515,6 +530,7 @@ el.innerHTML=html;
 var MENU_KW={
 "カットをお願いします。":"カット",
 "カラーをお願いします。":"カラー",
+"ブリーチカラーをお願いします。":"ブリーチカラー",
 "パーマをお願いします。":"パーマ",
 "トリートメントをお願いします。":"トリートメント",
 "ヘッドスパをお願いします。":"ヘッドスパ",
@@ -523,6 +539,14 @@ var MENU_KW={
 };
 function menuKeyword(){
 var kws=cardState.service.map(function(ja){return MENU_KW[ja]}).filter(Boolean);
+/* 漂染已包含染髮，不再重複列カラー */
+if(kws.indexOf("ブリーチカラー")>=0)
+kws=kws.filter(function(k){return k!=="カラー"});
+/* 只勾粉紅色、沒勾染髮項目時，搜尋關鍵字先帶ブリーチカラー，
+   避免找到不含漂髮的一般カラー券；已漂過、只想上色的人改勾「染髮」即可 */
+if(cardState.color&&cardState.color.indexOf("ピンク色にしたいです。")>=0&&
+kws.indexOf("カラー")<0&&kws.indexOf("ブリーチカラー")<0)
+kws.push("ブリーチカラー");
 /* 勾了護髮需求但沒勾項目，也把トリートメント帶進方案名稱 */
 if(cardState.treatment&&cardState.treatment.length&&
 cardState.treatment.indexOf("トリートメントは不要です。")<0&&
