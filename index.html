@@ -89,6 +89,9 @@ section{padding:38px 0 10px;scroll-margin-top:64px}
 .group-summary:empty{display:none}
 .group-body{padding-top:4px}
 .group-body[hidden]{display:none}
+.last-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;font-weight:700}
+.last-row input[type=number]{width:5.5em;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:9px 11px;min-height:44px}
+.last-row select{width:auto;min-height:44px;padding:9px 11px}
 .note-cat{margin:16px 0 8px;font-weight:800;font-size:.95rem}
 .note-cat:first-child{margin-top:4px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
@@ -444,9 +447,7 @@ var CARD_GROUPS=[
 {id:"history",title:"漂染與受損史",small:"設計師最需要知道的",mode:"multi",opts:[
 ["ブリーチをしたことがあります。","漂過頭髮"],["ブリーチはしたことがありません。","從沒漂過"],
 ["黒染めをしたことがあります。","染過黑髮"],["縮毛矯正をしています。","做過縮毛矯正／離子燙"],
-["髪がかなり傷んでいます。","受損嚴重"],["少し傷んでいます。","輕微受損"],
-["最後にカラーをしたのは3か月以上前です。","上次染髮是 3 個月前以上"],
-["最後にパーマをかけたのは3か月以内です。","上次燙髮在 3 個月內"]]},
+["髪がかなり傷んでいます。","受損嚴重"],["少し傷んでいます。","輕微受損"]]},
 {id:"cut",title:"剪髮長度",mode:"single",opts:[
 ["長さは変えず、毛先だけ整えてください。","長度不變，只修髮尾"],
 ["3cmくらい切ってください。","剪短約 3 公分"],["5cmくらい切ってください。","剪短約 5 公分"],
@@ -527,6 +528,7 @@ var on=cardState[g.id].indexOf(o[0])>=0;
 if(summaryEls[g.id]){
 var picked=g.opts.filter(function(o){return cardState[g.id].indexOf(o[0])>=0})
 .map(function(o){return o[1]});
+if(g.id==="history")picked=picked.concat(lastTimeLines().map(function(l){return l.zh}));
 summaryEls[g.id].textContent=picked.length?("已選："+picked.join("、")):"";
 }
 }
@@ -567,6 +569,46 @@ refreshGroup(groupById("service"));
 refreshGroup(g);
 renderCard();
 }
+/* 上次染髮／燙髮：自己填「幾 週／個月／年 前」，空白就不放進卡片 */
+var LAST_UNITS={w:["週","週間"],m:["個月","か月"],y:["年","年"]};
+var LAST_DEFS=[
+{key:"color",zh:"上次染髮",jaHead:"最後にカラーをしたのは"},
+{key:"perm",zh:"上次燙髮",jaHead:"最後にパーマをかけたのは"}];
+var lastTimes={color:{n:"",u:"m"},perm:{n:"",u:"m"}};
+var lastTimeEls={};
+function lastTimeLines(){
+var out=[];
+LAST_DEFS.forEach(function(d){
+var t=lastTimes[d.key], n=parseInt(t.n,10);
+if(!(n>0))return;
+var u=LAST_UNITS[t.u];
+out.push({ja:d.jaHead+"約"+n+u[1]+"前です。",zh:d.zh+"約 "+n+" "+u[0]+"前"});
+});
+return out;
+}
+function buildLastTimeInputs(){
+var wrap=document.createElement("div"); wrap.className="last-time";
+var tip=document.createElement("p"); tip.className="hint"; tip.style.margin="12px 0 4px";
+tip.textContent="上次染髮、燙髮大概是多久前？填數字就好，沒做過或不記得就留空。";
+wrap.appendChild(tip);
+LAST_DEFS.forEach(function(d){
+var row=document.createElement("div"); row.className="last-row";
+var lab=document.createElement("label"); lab.htmlFor="last-"+d.key; lab.textContent=d.zh+"約";
+var num=document.createElement("input"); num.type="number"; num.id="last-"+d.key;
+num.min="1"; num.max="99"; num.step="1"; num.inputMode="numeric"; num.placeholder="例：3";
+var sel=document.createElement("select"); sel.setAttribute("aria-label",d.zh+"的時間單位");
+[["w","週"],["m","個月"],["y","年"]].forEach(function(o){
+var op=document.createElement("option"); op.value=o[0]; op.textContent=o[1]; sel.appendChild(op);});
+sel.value="m";
+var tail=document.createElement("span"); tail.textContent="前";
+function upd(){lastTimes[d.key]={n:num.value,u:sel.value}; refreshGroup(groupById("history")); renderCard();}
+num.addEventListener("input",upd); sel.addEventListener("change",upd);
+lastTimeEls[d.key]={num:num,sel:sel};
+row.appendChild(lab); row.appendChild(num); row.appendChild(sel); row.appendChild(tail);
+wrap.appendChild(row);
+});
+return wrap;
+}
 /* 折疊清單：預設只展開「想做的項目」與「漂染與受損史」，
    其他收起，手機不用滑很長；點標題列展開／收起 */
 var OPEN_BY_DEFAULT={service:true,history:true};
@@ -598,7 +640,9 @@ var key=g.id+"|"+o[0];
 (optEls[key]=optEls[key]||[]).push(b);
 b.addEventListener("click",function(){toggleOpt(g,o[0])});
 });
-acc.body.appendChild(chips); formEl.appendChild(acc.div);
+acc.body.appendChild(chips);
+if(g.id==="history")acc.body.appendChild(buildLastTimeInputs());
+formEl.appendChild(acc.div);
 });
 /* 自己補充一句：不做自動翻譯，避免翻錯；引導用簡單英文 */
 var customNote="";
@@ -626,7 +670,8 @@ zh:"你好，我從台灣來，不會說日文，請看這張卡，也可以用�
 function cardLines(){
 var lines=[];
 CARD_GROUPS.forEach(function(g){cardState[g.id].forEach(function(ja){
-if(ja!==SIMPLE_JA)lines.push({ja:ja,zh:ZH_OF[ja]})})});
+if(ja!==SIMPLE_JA)lines.push({ja:ja,zh:ZH_OF[ja]})});
+if(g.id==="history")lines=lines.concat(lastTimeLines());});
 if(customNote)lines.push({ja:"その他希望："+customNote,zh:"自己補充（未翻譯）"});
 return lines;
 }
@@ -828,6 +873,8 @@ this.setAttribute("aria-pressed",big?"true":"false");
 el.scrollIntoView({block:"nearest"});
 });
 $("#reset-card").addEventListener("click",function(){
+LAST_DEFS.forEach(function(d){lastTimes[d.key]={n:"",u:"m"};
+if(lastTimeEls[d.key]){lastTimeEls[d.key].num.value="";lastTimeEls[d.key].sel.value="m";}});
 CARD_GROUPS.forEach(function(g){cardState[g.id]=[];refreshGroup(g)});
 formEl.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});
 customNote="";cin.value="";cacc.summary.textContent="";
