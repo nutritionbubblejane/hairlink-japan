@@ -7,6 +7,20 @@
 <link rel="icon" href="data:,">
 <title>HairLink Japan｜不會日文也能在日本做頭髮</title>
 <meta name="description" content="給台灣旅客的日本美髮小工具：日文溝通卡（含護髮）、HOT PEPPER 方案對照、預約教學與註冊資料準備。">
+<link rel="canonical" href="https://nutritionbubblejane.github.io/hairlink-japan/">
+<!-- 分享預覽（Threads／LINE／FB 貼連結時顯示的卡片） -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HairLink Japan">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://nutritionbubblejane.github.io/hairlink-japan/">
+<meta property="og:title" content="HairLink Japan｜不會日文也能在日本做頭髮">
+<meta property="og:description" content="勾選想做的剪、染、燙、護髮，馬上產生日文溝通卡；附 HOT PEPPER 方案對照與預約教學。免費使用。">
+<meta property="og:image" content="https://nutritionbubblejane.github.io/hairlink-japan/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Google Search Console 驗證：申請時選「HTML 標記」，把 content 的值貼進來後取消註解 -->
+<!-- <meta name="google-site-verification" content="貼上你的驗證碼"> -->
 <style>
 :root{
 --bg:#fdf7f7; --surface:#ffffff; --surface2:#fff1f2; --ink:#241a1e; --muted:#75636b;
@@ -62,6 +76,17 @@ section{padding:38px 0 10px;scroll-margin-top:64px}
 .chip .jp{font-weight:500;opacity:.72;font-size:.86em;margin-left:3px}
 .group-note{background:var(--surface2);border-radius:12px;padding:11px 14px;font-size:.9rem;color:var(--muted);margin:0 0 12px}
 .group-note b{color:var(--ink)}
+/* 折疊清單：標題列顯示已選摘要，收起也看得到選了什麼 */
+.group{border-bottom:1px solid var(--line);padding-bottom:14px}
+.group:last-child{border-bottom:0;padding-bottom:0}
+.group-head{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:none;border:0;padding:6px 0;min-height:48px;font-weight:800;font-size:1rem}
+.group-head small{color:var(--muted);font-weight:500}
+.group-head .chev{margin-left:auto;flex:0 0 auto;color:var(--muted);transition:transform .18s}
+.group-head[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.group-summary{display:block;font-weight:600;font-size:.88rem;color:var(--accent);margin-top:1px}
+.group-summary:empty{display:none}
+.group-body{padding-top:4px}
+.group-body[hidden]{display:none}
 .note-cat{margin:16px 0 8px;font-weight:800;font-size:.95rem}
 .note-cat:first-child{margin-top:4px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
@@ -100,6 +125,23 @@ textarea{resize:vertical;line-height:1.6}
 .save-status{margin:14px 0 0;padding:11px 14px;border-radius:12px;background:var(--surface2);
 color:var(--ink)!important;font-weight:700}
 .save-sheet img.highlight{outline:3px solid var(--accent);outline-offset:2px}
+/* 參考照片 */
+.photo-box{margin-top:14px;padding:14px 16px;border:1.5px dashed var(--line);border-radius:14px;background:var(--surface)}
+.photo-box b{display:block;margin-bottom:4px}
+.photo-box input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.photo-box label.tool-btn{display:inline-flex;align-items:center;cursor:pointer}
+.photo-box .photo-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.card-preview .ref-photo{margin-top:14px;border-top:1.5px dashed #d9c3cb;padding-top:12px}
+.card-preview .ref-photo .ja{font-weight:800}
+.card-preview .ref-photo img{display:block;max-width:100%;max-height:360px;border-radius:10px;margin-top:8px}
+/* 下載後提示（LINE／回報） */
+.cta-box{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--surface2)}
+.cta-box p{margin:0 0 10px!important;color:var(--ink)!important;font-size:.95rem}
+.cta-box .save-actions{margin-top:0}
+.cta-box a.tool-btn{text-decoration:none;display:inline-flex;align-items:center}
+.cta-line{background:#06c755!important;border-color:#06c755!important;color:#fff!important}
+footer .cta-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+footer .cta-links a{text-decoration:none;display:inline-flex;align-items:center}
 /* 教學步驟 */
 ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
 ol.steps>li{counter-increment:s;display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -178,7 +220,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 <div class="sec-head">
 
 <h2>日文髮型溝通卡</h2>
-<p>勾選你的髮況與想要的髮型，就會即時產生一張日文卡。每個選項都是「中文（日文）」對照，燙髮與護髮也照日本沙龍菜單的叫法分。做好後下載圖片存進相簿，現場直接出示。</p>
+<p>點分類標題展開選項，勾選你的髮況與想要的髮型，就會即時產生一張日文卡；收起後標題下方仍會顯示你選了什麼。每個選項都是「中文（日文）」對照，燙髮與護髮也照日本沙龍菜單的叫法分。做好後下載圖片存進相簿，現場直接出示。</p>
 </div>
 <div class="grid2">
 <div class="panel" id="card-form"></div>
@@ -192,6 +234,15 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 <span class="copied" id="card-copied" hidden>已複製 ✓</span>
 <span class="copied" id="download-status" hidden></span>
 </div>
+<div class="photo-box">
+<b>加一張參考照片（選填）</b>
+<span class="hint">想要的髮型或髮色照片會放進溝通卡，下載的圖片也會一起包含。照片只在你的手機裡處理，不會上傳。</span>
+<div class="photo-row">
+<label class="tool-btn" for="ref-photo">選擇照片</label>
+<input type="file" id="ref-photo" accept="image/*">
+<button class="tool-btn" id="remove-photo" type="button" hidden>移除照片</button>
+</div>
+</div>
 <div class="save-overlay" id="save-overlay" hidden>
 <div class="save-sheet" role="dialog" aria-modal="true" aria-labelledby="save-title">
 <h3 id="save-title">儲存溝通卡圖片</h3>
@@ -201,6 +252,13 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 <div class="save-actions">
 <button class="tool-btn primary" id="save-link" type="button">下載 PNG</button>
 <button class="tool-btn" id="close-save" type="button">關閉</button>
+</div>
+<div class="cta-box" id="save-cta" hidden>
+<p id="save-cta-text">存好了嗎？加 LINE 收出發前提醒和新的溝通卡；做完頭髮也歡迎回報店家，幫下一個人避雷。</p>
+<div class="save-actions">
+<a class="tool-btn cta-line" id="cta-line" href="#" target="_blank" rel="noopener" hidden>加 LINE 好友</a>
+<a class="tool-btn" id="cta-feedback" href="#" target="_blank" rel="noopener" hidden>回報店家／使用心得</a>
+</div>
 </div>
 </div>
 </div>
@@ -328,12 +386,38 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 </section>
 
 <footer>
-<p>HairLink Japan 是給台灣旅客的個人小工具，與 HOT PEPPER Beauty 及各沙龍無合作關係。日文句子為溝通輔助，最終髮型、價格與優惠券資格以店家現場說明為準。填寫的資料只在這一頁運算，不會送出或儲存。</p>
+<div class="cta-links" id="footer-cta" hidden>
+<a class="tool-btn cta-line" id="footer-line" href="#" target="_blank" rel="noopener" hidden>加 LINE 收新溝通卡</a>
+<a class="tool-btn" id="footer-feedback" href="#" target="_blank" rel="noopener" hidden>回報店家／使用心得</a>
+</div>
+<p>HairLink Japan 是給台灣旅客的個人小工具，與 HOT PEPPER Beauty 及各沙龍無合作關係。日文句子為溝通輔助，最終髮型、價格與優惠券資格以店家現場說明為準。你填寫的內容、姓名、生日與參考照片都只在這一頁運算，不會送出或儲存；若網站啟用 Google Analytics，只會匿名統計瀏覽量與按鈕使用次數，用來改善工具。</p>
 </footer>
 </main>
 
 <script>
 "use strict";
+/* ================= 設定：申請好之後把值填在這裡 =================
+   GA_ID：Google Analytics 4 的「評估 ID」，長得像 G-XXXXXXXXXX（留空就不載入 GA）
+   LINE_URL：LINE 官方帳號的加好友連結，例如 https://lin.ee/xxxxxxx（留空就不顯示按鈕）
+   FEEDBACK_URL：Google 表單的分享連結（留空就不顯示按鈕） */
+var CONFIG={
+GA_ID:"",
+LINE_URL:"",
+FEEDBACK_URL:""
+};
+/* GA4：只統計瀏覽與按鈕使用次數，不送出使用者填寫的內容 */
+if(CONFIG.GA_ID){
+var gs=document.createElement("script");gs.async=true;
+gs.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(CONFIG.GA_ID);
+document.head.appendChild(gs);
+window.dataLayer=window.dataLayer||[];
+window.gtag=function(){window.dataLayer.push(arguments);};
+window.gtag("js",new Date());
+window.gtag("config",CONFIG.GA_ID);
+}
+function track(name,params){
+try{if(CONFIG.GA_ID&&window.gtag)window.gtag("event",name,params||{});}catch(e){}
+}
 function $(s){return document.querySelector(s)}
 function copyText(t,flagEl){
 function done(){ if(flagEl){flagEl.hidden=false; setTimeout(function(){flagEl.hidden=true},2000);}}
@@ -359,7 +443,8 @@ var CARD_GROUPS=[
 ["ブリーチをしたことがあります。","漂過頭髮"],["ブリーチはしたことがありません。","從沒漂過"],
 ["黒染めをしたことがあります。","染過黑髮"],["縮毛矯正をしています。","做過縮毛矯正／離子燙"],
 ["髪がかなり傷んでいます。","受損嚴重"],["少し傷んでいます。","輕微受損"],
-["最後にカラーをしたのは3か月以上前です。","上次染髮是 3 個月前以上"]]},
+["最後にカラーをしたのは3か月以上前です。","上次染髮是 3 個月前以上"],
+["最後にパーマをかけたのは3か月以内です。","上次燙髮在 3 個月內"]]},
 {id:"cut",title:"剪髮長度",mode:"single",opts:[
 ["長さは変えず、毛先だけ整えてください。","長度不變，只修髮尾"],
 ["3cmくらい切ってください。","剪短約 3 公分"],["5cmくらい切ってください。","剪短約 5 公分"],
@@ -429,13 +514,19 @@ opts:[
 ["大きな荷物を置く場所はありますか。","有地方放行李嗎"],
 ["クレジットカードは使えますか。","可以刷卡嗎"]]}
 ];
-var cardState={}, optEls={};
+var cardState={}, optEls={}, summaryEls={};
 var formEl=$("#card-form");
 function refreshGroup(g){
 g.opts.forEach(function(o){
 var on=cardState[g.id].indexOf(o[0])>=0;
 (optEls[g.id+"|"+o[0]]||[]).forEach(function(el){el.setAttribute("aria-pressed",on?"true":"false")});
 });
+/* 收起時標題列仍顯示已選內容，避免選了卻看不到 */
+if(summaryEls[g.id]){
+var picked=g.opts.filter(function(o){return cardState[g.id].indexOf(o[0])>=0})
+.map(function(o){return o[1]});
+summaryEls[g.id].textContent=picked.length?("已選："+picked.join("、")):"";
+}
 }
 function groupById(id){return CARD_GROUPS.filter(function(g){return g.id===id})[0]}
 function toggleOpt(g,ja){
@@ -474,11 +565,27 @@ refreshGroup(groupById("service"));
 refreshGroup(g);
 renderCard();
 }
+/* 折疊清單：預設只展開「想做的項目」與「漂染與受損史」，
+   其他收起，手機不用滑很長；點標題列展開／收起 */
+var OPEN_BY_DEFAULT={service:true,history:true};
+function makeAccordion(titleHtml,open){
+var div=document.createElement("div"); div.className="group";
+var head=document.createElement("button"); head.type="button"; head.className="group-head";
+head.setAttribute("aria-expanded",open?"true":"false");
+head.innerHTML="<span>"+titleHtml+'<span class="group-summary"></span></span><span class="chev" aria-hidden="true">▾</span>';
+var body=document.createElement("div"); body.className="group-body"; body.hidden=!open;
+head.addEventListener("click",function(){
+var now=head.getAttribute("aria-expanded")==="true";
+head.setAttribute("aria-expanded",now?"false":"true"); body.hidden=now;
+});
+div.appendChild(head); div.appendChild(body);
+return {div:div,body:body,summary:head.querySelector(".group-summary")};
+}
 CARD_GROUPS.forEach(function(g){
 cardState[g.id]=[];
-var div=document.createElement("div"); div.className="group";
-div.innerHTML="<h3>"+g.title+(g.small?" <small>"+g.small+"</small>":"")+(g.mode==="single"?" <small>（單選）</small>":"")+"</h3>";
-if(g.note){var n=document.createElement("p"); n.className="group-note"; n.innerHTML=g.note; div.appendChild(n);}
+var acc=makeAccordion(g.title+(g.small?" <small>"+g.small+"</small>":"")+(g.mode==="single"?" <small>（單選）</small>":""),!!OPEN_BY_DEFAULT[g.id]);
+summaryEls[g.id]=acc.summary;
+if(g.note){var n=document.createElement("p"); n.className="group-note"; n.innerHTML=g.note; acc.body.appendChild(n);}
 var chips=document.createElement("div"); chips.className="chips";
 g.opts.forEach(function(o){
 var b=document.createElement("button"); b.type="button"; b.setAttribute("aria-pressed","false");
@@ -489,18 +596,20 @@ var key=g.id+"|"+o[0];
 (optEls[key]=optEls[key]||[]).push(b);
 b.addEventListener("click",function(){toggleOpt(g,o[0])});
 });
-div.appendChild(chips); formEl.appendChild(div);
+acc.body.appendChild(chips); formEl.appendChild(acc.div);
 });
 /* 自己補充一句：不做自動翻譯，避免翻錯；引導用簡單英文 */
 var customNote="";
-var cdiv=document.createElement("div"); cdiv.className="group";
-cdiv.innerHTML='<h3>自己補充一句 <small>（選填，不會自動翻譯）</small></h3>'+
-'<p class="group-note">上面沒有的需求才寫這裡，建議用<b>簡單英文短句</b>，現場配合翻譯軟體給設計師看。</p>';
+var cacc=makeAccordion('自己補充一句 <small>（選填，不會自動翻譯）</small>',false);
+var cnote=document.createElement("p"); cnote.className="group-note";
+cnote.innerHTML='上面沒有的需求才寫這裡，建議用<b>簡單英文短句</b>，現場配合翻譯軟體給設計師看。';
+cacc.body.appendChild(cnote);
 var cin=document.createElement("input"); cin.type="text"; cin.id="custom-note"; cin.maxLength=80;
 cin.placeholder="例：Please keep my sideburns.";
 cin.setAttribute("aria-label","自己補充一句（簡單英文）");
-cin.addEventListener("input",function(){customNote=cin.value.trim();renderCard();});
-cdiv.appendChild(cin); formEl.appendChild(cdiv);
+cin.addEventListener("input",function(){customNote=cin.value.trim();
+cacc.summary.textContent=customNote?("已填："+customNote):"";renderCard();});
+cacc.body.appendChild(cin); formEl.appendChild(cacc.div);
 var ZH_OF={}; CARD_GROUPS.forEach(function(g){g.opts.forEach(function(o){ZH_OF[o[0]]=o[1]})});
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
 var SIMPLE_JA="簡単な日本語なら話せます。ゆっくり話してください。";
@@ -519,12 +628,17 @@ if(ja!==SIMPLE_JA)lines.push({ja:ja,zh:ZH_OF[ja]})})});
 if(customNote)lines.push({ja:"その他希望："+customNote,zh:"自己補充（未翻譯）"});
 return lines;
 }
+/* 參考照片：只在本機縮圖處理，不上傳 */
+var refPhotoUrl="",refPhotoImg=null;
+var PHOTO_JA="参考写真：この写真のような髪型・髪色にしたいです。";
+var PHOTO_ZH="參考照片：想做成照片這樣的髮型／髮色";
 function renderCard(){
 var lines=cardLines(), el=$("#card-preview");
 var gr=greeting();
 var html='<div class="hello"><b>'+esc(gr.ja)+'</b><br>'+esc(gr.zh)+'</div>';
 if(!lines.length) html+='<p class="empty">← 先在左邊勾選你的需求，這裡會產生日文卡。</p>';
 lines.forEach(function(l){html+='<div class="card-line"><div class="ja">'+esc(l.ja)+'</div><div class="zh">'+esc(l.zh)+"</div></div>"});
+if(refPhotoUrl)html+='<div class="ref-photo"><div class="ja">'+esc(PHOTO_JA)+'</div><div class="zh">'+esc(PHOTO_ZH)+'</div><img src="'+refPhotoUrl+'" alt="參考照片"></div>';
 el.innerHTML=html;
 }
 var MENU_KW={
@@ -568,12 +682,13 @@ var _renderCard=renderCard;
 renderCard=function(){_renderCard();renderMenuKw();};
 renderCard();
 $("#copy-kw").addEventListener("click",function(){
-var kw=menuKeyword(); if(kw)copyText(kw,$("#kw-copied"));
+var kw=menuKeyword(); if(kw){copyText(kw,$("#kw-copied"));track("copy_keyword",{menu:kw});}
 });
 $("#copy-card").addEventListener("click",function(){
 var t=greeting().ja+"\n"+
 cardLines().map(function(l){return l.ja}).join("\n");
 copyText(t,$("#card-copied"));
+track("copy_card",{menu:menuKeyword()||"none",lines:cardLines().length});
 });
 $("#download-card").addEventListener("click",function(){
 var W=1080,PAD=80,CW=W-PAD*2;
@@ -599,6 +714,14 @@ lines.forEach(function(l){
 wrap(l.ja,48,true).forEach(function(t){blocks.push({t:t,px:48,bold:true,color:"#1c1418",lh:68})});
 wrap(l.zh,32,false).forEach(function(t){blocks.push({t:t,px:32,bold:false,color:"#8a707b",lh:46,after:22})});
 });
+if(refPhotoImg&&refPhotoImg.naturalWidth){
+blocks.push({rule:true,lh:44});
+wrap(PHOTO_JA,40,true).forEach(function(t){blocks.push({t:t,px:40,bold:true,color:"#1c1418",lh:58})});
+wrap(PHOTO_ZH,30,false).forEach(function(t){blocks.push({t:t,px:30,bold:false,color:"#8a707b",lh:44,after:14})});
+var sc=Math.min(CW/refPhotoImg.naturalWidth,1100/refPhotoImg.naturalHeight);
+var pw=Math.round(refPhotoImg.naturalWidth*sc),ph=Math.round(refPhotoImg.naturalHeight*sc);
+blocks.push({img:refPhotoImg,w:pw,h:ph,lh:ph,after:10});
+}
 blocks.push({t:"HairLink Japan",px:28,bold:true,color:"#c9184a",lh:40,before:26});
 var H=PAD*2+blocks.reduce(function(a,b){return a+b.lh+(b.after||0)+(b.before||0)},0);
 cv.width=W;cv.height=H;
@@ -610,6 +733,7 @@ blocks.forEach(function(b){
 y+=(b.before||0);
 if(b.rule){ctx.strokeStyle="#d9c3cb";ctx.lineWidth=3;ctx.setLineDash([10,8]);
 ctx.beginPath();ctx.moveTo(PAD,y+10);ctx.lineTo(W-PAD,y+10);ctx.stroke();ctx.setLineDash([]);}
+else if(b.img){ctx.drawImage(b.img,PAD+Math.round((CW-b.w)/2),y,b.w,b.h);}
 else{ctx.font=font(b.px,b.bold);ctx.fillStyle=b.color;ctx.textBaseline="top";ctx.fillText(b.t,PAD,y);}
 y+=b.lh+(b.after||0);
 });
@@ -639,6 +763,7 @@ $("#save-desc").innerHTML=(canShareFile&&coarse)
 ?"圖片已產生。按「下載 PNG」儲存；如果沒有跳出下載，<b>長按下方圖片 → 儲存到照片／相簿</b>也可以。"
 :"圖片已產生。按「下載 PNG」把圖片存到電腦。也可以在下方圖片上<b>按右鍵 → 另存圖片</b>。");
 $("#save-overlay").hidden=false;
+track("download_card",{menu:menuKeyword()||"none",lines:lines.length,has_photo:refPhotoImg?"yes":"no"});
 var status=$("#download-status");
 status.textContent="圖片已產生 ✓"; status.hidden=false;
 setTimeout(function(){status.hidden=true},4000);
@@ -657,6 +782,7 @@ showSaveStatus("如果沒有看到儲存視窗，請長按上方圖片 → 儲�
 }
 $("#save-link").addEventListener("click",function(){
 if(!cardImageDataUrl){fallbackSaveHint();return;}
+track("save_card");
 /* 唯一一顆「下載 PNG」，依裝置自動選存法：
    - 手機（觸控）且支援分享檔案 → 跳系統儲存視窗，選「儲存影像」存相簿。
      手機上 <a download> 在 App 內嵌瀏覽器常被默默擋掉、按了沒反應，
@@ -700,10 +826,33 @@ this.setAttribute("aria-pressed",big?"true":"false");
 el.scrollIntoView({block:"nearest"});
 });
 $("#reset-card").addEventListener("click",function(){
-CARD_GROUPS.forEach(function(g){cardState[g.id]=[]});
+CARD_GROUPS.forEach(function(g){cardState[g.id]=[];refreshGroup(g)});
 formEl.querySelectorAll(".chip").forEach(function(c){c.setAttribute("aria-pressed","false")});
-customNote="";cin.value="";
+customNote="";cin.value="";cacc.summary.textContent="";
+clearPhoto();
 renderCard();
+});
+function clearPhoto(){
+refPhotoUrl="";refPhotoImg=null;$("#ref-photo").value="";$("#remove-photo").hidden=true;
+}
+$("#remove-photo").addEventListener("click",function(){clearPhoto();renderCard();});
+$("#ref-photo").addEventListener("change",function(){
+var f=this.files&&this.files[0]; if(!f)return;
+var url=URL.createObjectURL(f), src=new Image();
+src.onload=function(){
+/* 縮到最長邊 1400px，避免手機記憶體不夠、下載圖太大 */
+var s=Math.min(1,1400/Math.max(src.naturalWidth,src.naturalHeight));
+var c=document.createElement("canvas");
+c.width=Math.round(src.naturalWidth*s);c.height=Math.round(src.naturalHeight*s);
+c.getContext("2d").drawImage(src,0,0,c.width,c.height);
+URL.revokeObjectURL(url);
+refPhotoUrl=c.toDataURL("image/jpeg",.88);
+var im=new Image();
+im.onload=function(){refPhotoImg=im;$("#remove-photo").hidden=false;renderCard();track("add_photo");};
+im.src=refPhotoUrl;
+};
+src.onerror=function(){URL.revokeObjectURL(url);alert("這張照片讀不出來，請換一張 JPG 或 PNG 試試。");};
+src.src=url;
 });
 
 /* ================= 片假名轉換 ================= */
@@ -826,10 +975,12 @@ var noteState=NOTES.map(function(n){return n[2]});
 var noteChipEls=[];
 /* 互斥選項：不會日文 vs 簡單日文可以；刷卡確認 vs 付現金 */
 var NOTE_EXCLUSIVE=[[0,1],[18,19]];
-var noteChips=$("#note-chips"), noteIdx=0;
-NOTE_GROUPS.forEach(function(g){
-var h=document.createElement("div");h.className="note-cat";h.textContent=g.title;noteChips.appendChild(h);
-var wrap=document.createElement("div");wrap.className="chips";noteChips.appendChild(wrap);
+var noteChips=$("#note-chips"), noteIdx=0, noteSummaries=[];
+NOTE_GROUPS.forEach(function(g,gi){
+var acc=makeAccordion(g.title,gi===0);
+noteSummaries.push({el:acc.summary,start:noteIdx,count:g.items.length});
+noteChips.appendChild(acc.div);
+var wrap=document.createElement("div");wrap.className="chips";acc.body.appendChild(wrap);
 g.items.forEach(function(n){
 var i=noteIdx++;
 var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=n[1];
@@ -849,13 +1000,31 @@ wrap.appendChild(b);
 });
 });
 function renderNote(){
+noteSummaries.forEach(function(s){
+var names=[];
+for(var i=s.start;i<s.start+s.count;i++)if(noteState[i])names.push(NOTES[i][1]);
+s.el.textContent=names.length?("已選："+names.join("、")):"";
+});
 var picked=NOTES.filter(function(_,i){return noteState[i]});
 var text=picked.map(function(n){return n[0]}).join("\n");
 $("#note-out").value=text;
 $("#note-count").textContent="（已選 "+picked.length+" 項・共 "+text.replace(/\n/g,"").length+" 字）";
 }
 renderNote();
-$("#copy-note").addEventListener("click",function(){copyText($("#note-out").value,$("#note-copied"))});
+$("#copy-note").addEventListener("click",function(){copyText($("#note-out").value,$("#note-copied"));track("copy_note");});
+
+/* ================= LINE／回報按鈕（有填網址才顯示） ================= */
+(function(){
+var any=false;
+[["#cta-line","#footer-line",CONFIG.LINE_URL,"line"],["#cta-feedback","#footer-feedback",CONFIG.FEEDBACK_URL,"feedback"]].forEach(function(r){
+if(!r[2])return; any=true;
+[r[0],r[1]].forEach(function(sel){
+var a=$(sel); a.href=r[2]; a.hidden=false;
+a.addEventListener("click",function(){track("cta_click",{target:r[3],place:sel.indexOf("footer")>=0?"footer":"save_sheet"});});
+});
+});
+$("#save-cta").hidden=!any; $("#footer-cta").hidden=!any;
+})();
 </script>
 </body>
 </html>
