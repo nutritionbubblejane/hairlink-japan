@@ -34,6 +34,8 @@
 --chip:#221a1e;--chip-on:#f6ecef;--chip-on-ink:#241a1e;--shadow:0 10px 30px rgba(0,0,0,.35)}
 }
 *{box-sizing:border-box}
+/* 設了 hidden 就一定隱藏，不被其他 display 規則蓋掉 */
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);
