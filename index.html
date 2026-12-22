@@ -320,9 +320,9 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
 </div>
 
 <div class="decide" style="margin-bottom:16px">
-<div class="panel"><h3>想省事、要中文</h3><p>Japan Salon Booking：繁中預約，可依語言／髮質篩選。</p><a href="https://www.japan-salon-booking.com/zh-tw" target="_blank" rel="noopener">japan-salon-booking.com →</a></div>
-<div class="panel"><h3>想先線上諮詢</h3><p>SAKURA Beauty Bookings：主打免日文溝通，東京／大阪／京都／福岡為主。</p><a href="https://sakurabb.com/zh-Hant" target="_blank" rel="noopener">sakurabb.com →</a></div>
-<div class="panel"><h3>想找特定店／比價</h3><p>HOT PEPPER Beauty：店數最多、能看評價與作品、能用優惠券，介面是日文。</p><a href="https://beauty.hotpepper.jp/" target="_blank" rel="noopener">beauty.hotpepper.jp →</a></div>
+<div class="panel"><h3>想省事、要中文</h3><p>Japan Salon Booking：繁中預約，可依語言／髮質篩選。</p><a data-track-outbound="japan_salon_booking" href="https://www.japan-salon-booking.com/zh-tw" target="_blank" rel="noopener">japan-salon-booking.com →</a></div>
+<div class="panel"><h3>想先線上諮詢</h3><p>SAKURA Beauty Bookings：主打免日文溝通，東京／大阪／京都／福岡為主。</p><a data-track-outbound="sakura_beauty_bookings" href="https://sakurabb.com/zh-Hant" target="_blank" rel="noopener">sakurabb.com →</a></div>
+<div class="panel"><h3>想找特定店／比價</h3><p>HOT PEPPER Beauty：店數最多、能看評價與作品、能用優惠券，介面是日文。</p><a data-track-outbound="hot_pepper_beauty" href="https://beauty.hotpepper.jp/" target="_blank" rel="noopener">beauty.hotpepper.jp →</a></div>
 </div>
 
 <div class="panel">
@@ -406,7 +406,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:800;co
    LINE_URL：LINE 官方帳號的加好友連結，例如 https://lin.ee/xxxxxxx（留空就不顯示按鈕）
    FEEDBACK_URL：Google 表單的分享連結（留空就不顯示按鈕） */
 var CONFIG={
-GA_ID:"",
+GA_ID:"G-SHYX9L1ZLQ",
 LINE_URL:"",
 FEEDBACK_URL:""
 };
@@ -423,6 +423,12 @@ window.gtag("config",CONFIG.GA_ID);
 function track(name,params){
 try{if(CONFIG.GA_ID&&window.gtag)window.gtag("event",name,params||{});}catch(e){}
 }
+/* 平台外連點擊統計：只送目的地名稱，不送使用者填寫內容 */
+document.querySelectorAll("a[data-track-outbound]").forEach(function(a){
+a.addEventListener("click",function(){
+track("outbound_click",{destination:a.getAttribute("data-track-outbound")});
+});
+});
 function $(s){return document.querySelector(s)}
 function copyText(t,flagEl){
 function done(){ if(flagEl){flagEl.hidden=false; setTimeout(function(){flagEl.hidden=true},2000);}}
